@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service | Axiom Digital Solutions</title>
+<link rel="canonical" href="https://axiomdigitalsol.com/terms.html">
+<meta name="description" content="Terms of Service for Axiom Digital Solutions: what we sell, prices, payment through Stripe, refunds and cancellation, care plans, ownership and contact details.">
+<meta name="theme-color" content="#040914">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23040914'/%3E%3Cpath d='M32 12 50 52H41L32 31 23 52H14Z' fill='none' stroke='%2300D4FF' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M24 42h16' stroke='%233D8BFF' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/axiom.css">
+<style>
+/* Legal document layout (shared by terms.html and privacy.html) */
+.doc-hero{padding:clamp(44px,7vw,88px) 0 clamp(24px,4vw,40px)}
+.doc-hero h1{font-size:clamp(2.1rem,5.4vw,3.6rem);margin-bottom:.35em}
+.doc-hero .lede{color:var(--muted);font-size:1.08rem;max-width:62ch;margin-bottom:1.25rem}
+.doc-meta{display:flex;flex-wrap:wrap;gap:8px}
+.doc-meta .chip b{color:var(--text);font-weight:500}
+.doc-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;padding-bottom:clamp(40px,6vw,80px)}
+.doc-main{min-width:0}
+@media (min-width:1024px){
+  .doc-hero{max-width:1058px;margin-inline:auto}
+  .doc-layout{grid-template-columns:250px minmax(0,760px);justify-content:center;column-gap:48px;row-gap:24px;align-items:start}
+  .doc-layout .short{grid-column:2;grid-row:1}
+  .doc-layout .toc{grid-column:1;grid-row:1 / span 2;position:sticky;top:calc(var(--header-h) + 24px);max-height:calc(100vh - var(--header-h) - 48px);overflow:auto}
+  .doc-layout .doc{grid-column:2;grid-row:2}
+  .toc summary{pointer-events:none}
+  .toc summary::after{display:none}
+}
+/* Summary box */
+.short{padding:clamp(20px,3.5vw,32px);border-color:var(--line-hi);background:linear-gradient(160deg,rgba(0,212,255,.08),rgba(12,28,60,.6) 55%)}
+.short::before,.short::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--neon);pointer-events:none}
+.short::before{top:-1px;left:-1px;border-right:0;border-bottom:0;border-top-left-radius:var(--radius)}
+.short::after{bottom:-1px;right:-1px;border-left:0;border-top:0;border-bottom-right-radius:var(--radius)}
+.short h2{font-size:1.3rem;margin-bottom:.8em;display:flex;align-items:center;gap:.6em}
+.short h2 .tag{font:500 .7rem/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--neon);border:1px solid var(--line-hi);border-radius:999px;padding:.4em .7em}
+.short ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.short li{position:relative;padding-left:1.5em;color:var(--text);line-height:1.6}
+.short li::before{content:">";position:absolute;left:0;top:0;font-family:var(--font-mono);color:var(--neon)}
+.short p.note{margin:1em 0 0;color:var(--muted);font-size:.92rem}
+/* Table of contents */
+.toc{padding:18px 18px 12px}
+.toc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:44px;font:500 .78rem/1 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"+";font-size:1.1rem;color:var(--neon)}
+.toc details[open] summary::after{content:"\2212"}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:2px}
+.toc a{display:flex;gap:.75em;align-items:baseline;min-height:40px;padding:9px 10px;border-radius:8px;color:var(--muted);font-size:.93rem;line-height:1.35;border-left:2px solid transparent}
+.toc a span{font:500 .74rem/1.35 var(--font-mono);color:var(--dim);flex:none}
+.toc a:hover{color:var(--text);background:rgba(61,139,255,.08)}
+.toc a.active{color:var(--text);border-left-color:var(--neon);background:rgba(0,212,255,.07)}
+.toc a.active span{color:var(--neon)}
+@media (max-width:1023px){.toc ol{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));column-gap:12px}.toc a{min-height:44px}}
+/* Document body */
+.doc{padding:clamp(22px,4.5vw,52px)}
+.doc section{padding-top:clamp(26px,3.5vw,36px);margin-top:clamp(26px,3.5vw,36px);border-top:1px solid var(--line)}
+.doc section:first-child{padding-top:0;margin-top:0;border-top:0}
+.doc h2{font-size:clamp(1.3rem,2.4vw,1.65rem);line-height:1.25;display:flex;align-items:baseline;gap:.7em;scroll-margin-top:calc(var(--header-h) + 20px);margin-bottom:.75em}
+.doc h2 .n{font:500 .8rem/1 var(--font-mono);color:var(--neon);letter-spacing:.06em;flex:none;padding:.35em .5em;border:1px solid var(--line-hi);border-radius:6px;background:rgba(0,212,255,.06)}
+.doc h3{font-size:1.05rem;margin:1.4em 0 .5em;color:var(--text)}
+.doc p,.doc li{color:var(--muted);line-height:1.75;font-size:1.02rem}
+.doc strong{color:var(--text);font-weight:600}
+.doc ul,.doc ol.list{padding-left:1.25em;margin:0 0 1em}
+.doc li{margin-bottom:.45em}
+.doc li::marker{color:var(--neon)}
+.doc a{text-decoration:underline;text-decoration-color:rgba(0,212,255,.4);text-underline-offset:3px;overflow-wrap:anywhere}
+.doc a:hover{text-decoration-color:var(--neon-3)}
+.callout{border:1px solid var(--line-hi);border-left:3px solid var(--neon);border-radius:var(--radius-sm);background:rgba(0,212,255,.05);padding:16px 18px;margin:0 0 1.2em}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.price-table{width:100%;border-collapse:collapse;margin:0 0 1.2em;font-size:.97rem}
+.price-table th,.price-table td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+.price-table thead th{font:500 .72rem/1.2 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.price-table td{color:var(--muted);line-height:1.6}
+.price-table td:first-child strong{display:block;color:var(--text)}
+.price-table td.price{font-family:var(--font-mono);color:var(--neon-3);white-space:nowrap;text-align:right}
+.price-table thead th:last-child{text-align:right}
+.contact-list{list-style:none;padding:0!important;display:grid;gap:6px}
+.contact-list li{margin:0}
+.contact-list .k{display:inline-block;min-width:5.5em;font:500 .78rem/1 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.doc-foot{margin-top:clamp(28px,4vw,40px);padding-top:20px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.doc-foot p{margin:0;font-size:.92rem;color:var(--dim)}
+@media (max-width:520px){.price-table th,.price-table td{padding:10px 6px}.price-table{font-size:.92rem}.price-table td.price{white-space:normal;width:5.5em}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="bg-circuit" aria-hidden="true"></canvas>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Axiom Digital Solutions, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#071226" stroke="rgba(0,212,255,.45)"/><path d="M32 12 50 52H41L32 31 23 52H14Z" fill="none" stroke="#00D4FF" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 42h16" stroke="#3D8BFF" stroke-width="3.5"/><circle cx="32" cy="12" r="3" fill="#7CF3FF"/></svg>
+      <span class="brand-name"><b>AXIOM</b><small>Digital Solutions</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#process">Process</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="start.html">Start a project</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <header class="doc-hero reveal">
+      <span class="kicker">Legal / terms.html</span>
+      <h1>Terms of <span class="grad">Service</span></h1>
+      <p class="lede">The rules for working with Axiom Digital Solutions: what you are buying, what it costs, how payment works, and what happens if you change your mind. Written in plain English.</p>
+      <div class="doc-meta">
+        <span class="chip">Effective: <b>December 4, 2026</b></span>
+        <span class="chip">Last updated: <b>December 4, 2026</b></span>
+        <span class="chip">Prices in <b>USD</b></span>
+      </div>
+    </header>
+
+    <div class="doc-layout">
+      <aside class="short panel panel-glow reveal" aria-labelledby="short-title">
+        <h2 id="short-title"><span class="tag">TL;DR</span> The short version</h2>
+        <ul>
+          <li>We design and build custom websites for local businesses and look after them with a monthly care plan.</li>
+          <li>You see a <strong>free concept</strong> of your site first. Nothing is charged until you accept a written proposal.</li>
+          <li>Launch package: <strong>$800 build</strong> (50% to start, 50% at launch) plus the <strong>$99/month</strong> Standard care plan. Other care plans: $49/month and from $199/month. Extra work is $60/hour, quoted before we start.</li>
+          <li>Payments go through <strong>Stripe</strong> (card or bank). Care plans renew monthly until you cancel.</li>
+          <li><strong>Refunds:</strong> cancel before build work begins and your deposit is refunded in full. After work begins, fees are non-refundable for work delivered, and you keep what has been delivered.</li>
+          <li>Cancel a care plan any time with 30 days' notice. Once the build is paid in full, you own your site's content and design. Your domain is always in your name.</li>
+        </ul>
+        <p class="note">This summary is for convenience. The full terms below, and your signed proposal, are what apply.</p>
+      </aside>
+
+      <nav class="toc panel reveal" aria-label="Table of contents">
+        <details open>
+          <summary>Contents</summary>
+          <ol>
+            <li><a href="#about"><span>01</span>About these terms</a></li>
+            <li><a href="#services"><span>02</span>What we sell</a></li>
+            <li><a href="#prices"><span>03</span>Prices</a></li>
+            <li><a href="#process"><span>04</span>How a project works</a></li>
+            <li><a href="#payment"><span>05</span>Payment and billing</a></li>
+            <li><a href="#refunds"><span>06</span>Refunds and cancellation</a></li>
+            <li><a href="#care"><span>07</span>Care plans</a></li>
+            <li><a href="#late"><span>08</span>Late payment</a></li>
+            <li><a href="#ownership"><span>09</span>Ownership and portfolio</a></li>
+            <li><a href="#your-content"><span>10</span>Your content and responsibilities</a></li>
+            <li><a href="#third-party"><span>11</span>Domains and third-party services</a></li>
+            <li><a href="#no-guarantees"><span>12</span>No guarantees</a></li>
+            <li><a href="#changes"><span>13</span>Changes to these terms</a></li>
+            <li><a href="#law"><span>14</span>Governing law</a></li>
+            <li><a href="#contact"><span>15</span>Contact</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <article class="doc panel panel-glow reveal" aria-label="Terms of Service">
+        <section aria-labelledby="about">
+          <h2 id="about"><span class="n">01</span>About these terms</h2>
+          <p>Axiom Digital Solutions ("Axiom", "we", "us") is a one-person website studio run by Joshua Magalhaes as a sole proprietor in Boynton Beach, FL. "You" means the person or business using this website or hiring us.</p>
+          <p>These terms apply when you use this website, send us the "Start your project" form, or buy any of our services. Before any work is charged, you and we agree a written proposal (the project agreement) that lists your project's scope, price and timeline. If the proposal and these terms ever disagree, the proposal wins for that project.</p>
+          <p>If we later form a company (for example, an LLC) to run the business, we will update these terms to name it.</p>
+        </section>
+
+        <section aria-labelledby="services">
+          <h2 id="services"><span class="n">02</span>What we sell</h2>
+          <ul>
+            <li><strong>Custom website design and build.</strong> A website designed for your business and published online. It includes a mobile-friendly design, contact, call and directions buttons, your hours, basic search-engine setup, and connecting your domain. The exact scope is listed in your proposal.</li>
+            <li><strong>Care plans.</strong> A monthly service that keeps your site hosted, online, secure and up to date, with a set amount of changes each month depending on the plan (see <a href="#care">section 7</a>).</li>
+            <li><strong>Extra work.</strong> Changes or additions outside your proposal or care plan, at an hourly rate quoted in advance.</li>
+            <li><strong>Domain registration.</strong> We can register your web address (domain) for you, in your name, at cost.</li>
+          </ul>
+          <p>We provide services only. We do not sell physical goods, and nothing is shipped.</p>
+        </section>
+
+        <section aria-labelledby="prices">
+          <h2 id="prices"><span class="n">03</span>Prices</h2>
+          <table class="price-table">
+            <caption class="sr-only">Current prices</caption>
+            <thead><tr><th scope="col">Service</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Launch website build</strong>One-time build fee. Comes with the Standard care plan below.</td><td class="price">$800</td></tr>
+              <tr><td><strong>Standard care plan</strong>Hosting, security and updates, up to 2 hours of changes a month, Google Business Profile updates, priority support. Included with the Launch build.</td><td class="price">$99/mo</td></tr>
+              <tr><td><strong>Basic care plan</strong>Hosting, keeping your domain running, 1 small edit a month.</td><td class="price">$49/mo</td></tr>
+              <tr><td><strong>Growth care plan</strong>Everything in Standard, plus social media graphics, a review-request system and a monthly report.</td><td class="price">from $199/mo</td></tr>
+              <tr><td><strong>Extra work</strong>Quoted in advance; nothing is billed without your approval.</td><td class="price">$60/hr</td></tr>
+              <tr><td><strong>Domain name</strong>Registered in your name. Typically about $10 to $15 a year, charged at cost.</td><td class="price">at cost</td></tr>
+              <tr><td><strong>Concept / sample of your site</strong>Shown before you pay anything.</td><td class="price">Free</td></tr>
+            </tbody>
+          </table>
+          <p>All prices are in US dollars. The price for your project is the one written in your accepted proposal. We may change the prices on this website from time to time, but a change never affects a proposal you have already accepted.</p>
+        </section>
+
+        <section aria-labelledby="process">
+          <h2 id="process"><span class="n">04</span>How a project works</h2>
+          <ol class="list">
+            <li><strong>Free concept.</strong> We prepare a concept (sample) of your site so you can see the direction. It costs nothing and you are under no obligation.</li>
+            <li><strong>Proposal.</strong> If you want to go ahead, we send a written proposal with the scope, price, care plan and timeline. Nothing is charged until you sign or accept it.</li>
+            <li><strong>Deposit and content.</strong> You pay 50% of the build fee and send us your content (photos, logo, business details). The timeline in your proposal (in business days) starts once we have both.</li>
+            <li><strong>Build and revisions.</strong> We build the site. You get <strong>two rounds of revisions</strong> before launch. Further changes are $60/hour, quoted in advance.</li>
+            <li><strong>Launch.</strong> We publish the site and connect your domain. The remaining 50% of the build fee is due at launch, and your care plan starts.</li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="payment">
+          <h2 id="payment"><span class="n">05</span>Payment and billing</h2>
+          <ul>
+            <li><strong>Payment processor.</strong> Payments are processed by Stripe, by card or bank payment. We never see or store your full card number; Stripe handles your payment details under its own terms and <a href="https://stripe.com/privacy" rel="noopener">privacy policy</a>.</li>
+            <li><strong>Build fee.</strong> 50% is due to start the build and 50% is due at launch.</li>
+            <li><strong>Care plans.</strong> Billed automatically each month, starting at launch, to the payment method you set up, until you cancel (see <a href="#refunds">section 6</a>).</li>
+            <li><strong>Extra work and domains.</strong> Billed as quoted and approved by you in advance.</li>
+            <li><strong>No surprise charges.</strong> We never charge you without an accepted proposal or your approval of a quote.</li>
+          </ul>
+          <p>Card payments may appear on your statement as "AXIOM DIGITAL". If you do not recognize a charge, or think something was billed in error, please email <a href="mailto:axiomdigitalsol@gmail.com">axiomdigitalsol@gmail.com</a> first. We will look into it and put it right quickly.</p>
+        </section>
+
+        <section aria-labelledby="refunds">
+          <h2 id="refunds"><span class="n">06</span>Refunds and cancellation</h2>
+          <div class="callout">
+            <ul>
+              <li><strong>Free concept:</strong> costs nothing, so there is nothing to refund.</li>
+              <li><strong>Cancel before build work begins:</strong> your deposit is refunded in full.</li>
+              <li><strong>Cancel after build work has begun:</strong> fees are non-refundable for work delivered. You receive everything delivered so far.</li>
+              <li><strong>Care plan:</strong> cancel any time with 30 days' notice. No refunds for partial months already billed.</li>
+            </ul>
+          </div>
+          <h3>Website build</h3>
+          <p>You can cancel a website project at any time by emailing <a href="mailto:axiomdigitalsol@gmail.com">axiomdigitalsol@gmail.com</a>. If you cancel before we have begun build work on your project, we refund your deposit in full. Once build work has begun, the fees you have paid are non-refundable for the work delivered, and we give you what has been delivered up to that point.</p>
+          <h3>Care plans</h3>
+          <p>You can cancel a care plan at any time by giving 30 days' notice in writing (an email is fine). Your plan, including hosting, continues to the end of the notice period, and billing then stops. We do not refund partial months that have already been billed. We can also end a care plan with 30 days' written notice to you.</p>
+          <h3>Refund method and billing questions</h3>
+          <p>Approved refunds are returned to the original payment method through Stripe. Your bank may take a few business days to show it. If you have a question or disagreement about a charge, please contact us at <a href="mailto:axiomdigitalsol@gmail.com">axiomdigitalsol@gmail.com</a> before opening a dispute with your bank, so we have a chance to resolve it with you directly.</p>
+        </section>
+
+        <section aria-labelledby="care">
+          <h2 id="care"><span class="n">07</span>Care plans</h2>
+          <p>A care plan keeps your website hosted, online and secure, and covers a set amount of changes each month:</p>
+          <ul>
+            <li><strong>Basic ($49/month):</strong> hosting, keeping your domain running, and 1 small edit a month.</li>
+            <li><strong>Standard ($99/month, included with the Launch build):</strong> hosting, security and updates, up to 2 hours of changes a month, Google Business Profile updates, and priority support.</li>
+            <li><strong>Growth (from $199/month):</strong> everything in Standard, plus social media graphics, a review-request system and a monthly report. The exact price depends on what you need and is set in your proposal.</li>
+          </ul>
+          <p>Work beyond your plan is quoted at $60/hour before we do it. If you end your care plan, hosting and care services stop at the end of the notice period. Because you own your site's content and design once the build is paid in full, you can ask us for a copy of your site files to host elsewhere.</p>
+        </section>
+
+        <section aria-labelledby="late">
+          <h2 id="late"><span class="n">08</span>Late payment</h2>
+          <p>If a monthly care plan payment is 15 or more days late, we may pause your care plan. After giving you notice, we may also take the site offline until the payment is made. The site goes back online once your account is up to date.</p>
+        </section>
+
+        <section aria-labelledby="ownership">
+          <h2 id="ownership"><span class="n">09</span>Ownership and portfolio</h2>
+          <ul>
+            <li><strong>Your domain</strong> is registered in your name and belongs to you.</li>
+            <li><strong>Your website:</strong> once the build fee is paid in full, you own your site's content and design.</li>
+            <li><strong>Your material</strong> (logos, photos, text you send us) stays yours.</li>
+            <li><strong>Portfolio:</strong> we may show your finished site in our portfolio.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="your-content">
+          <h2 id="your-content"><span class="n">10</span>Your content and responsibilities</h2>
+          <ul>
+            <li>You confirm that you have the rights to the photos, logos and text you give us, and that using them on your website will not break anyone else's rights.</li>
+            <li>You are responsible for the accuracy of your business details (prices, hours, services, licenses) shown on your site. Please check them before launch and tell us when they change.</li>
+            <li>Timelines depend on you sending content and feedback. If we are waiting on you, launch moves back accordingly.</li>
+            <li>Please do not ask us to publish anything unlawful, misleading or infringing; we may decline such requests.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="third-party">
+          <h2 id="third-party"><span class="n">11</span>Domains and third-party services</h2>
+          <p>Some parts of your website rely on other companies, such as your domain registrar, hosting platform, Stripe and Google (for example, your Google Business Profile). Their own terms apply to their services. We pass domain costs on at cost and do not mark them up. We are not responsible for outages or changes made by those companies.</p>
+        </section>
+
+        <section aria-labelledby="no-guarantees">
+          <h2 id="no-guarantees"><span class="n">12</span>No guarantees</h2>
+          <p>We work hard to make your website effective, but we do not guarantee search engine rankings, website traffic, phone calls or sales results. Those depend on many things outside our control.</p>
+        </section>
+
+        <section aria-labelledby="changes">
+          <h2 id="changes"><span class="n">13</span>Changes to these terms</h2>
+          <p>We may update these terms from time to time. The "Effective" date at the top shows when they last changed. Changes apply from that date and do not alter a proposal you have already accepted.</p>
+        </section>
+
+        <section aria-labelledby="law">
+          <h2 id="law"><span class="n">14</span>Governing law</h2>
+          <p>These terms are governed by the laws of the State of Florida. Any legal dispute will be handled in the courts located in Palm Beach County, Florida. Before that, we would much rather talk it through: please contact us first and we will try to sort it out together.</p>
+        </section>
+
+        <section aria-labelledby="contact">
+          <h2 id="contact"><span class="n">15</span>Contact</h2>
+          <p>Questions about these terms, a project or a charge? Get in touch:</p>
+          <ul class="contact-list">
+            <li><span class="k">Business</span> Axiom Digital Solutions</li>
+            <li><span class="k">Owner</span> Joshua Magalhaes</li>
+            <li><span class="k">Location</span> Boynton Beach, FL</li>
+            <li><span class="k">Email</span> <a href="mailto:axiomdigitalsol@gmail.com">axiomdigitalsol@gmail.com</a></li>
+            <li><span class="k">Phone</span> <a href="tel:+15614803454" data-tel>(561) 480-3454</a></li>
+          </ul>
+          <div class="doc-foot">
+            <p>See also our <a href="privacy.html">Privacy Policy</a>.</p>
+            <a class="btn btn-sm" href="start.html">Start a project</a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Axiom Digital Solutions, home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#071226" stroke="rgba(0,212,255,.45)"/><path d="M32 12 50 52H41L32 31 23 52H14Z" fill="none" stroke="#00D4FF" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 42h16" stroke="#3D8BFF" stroke-width="3.5"/><circle cx="32" cy="12" r="3" fill="#7CF3FF"/></svg><span class="brand-name"><b>AXIOM</b><small>Digital Solutions</small></span></a>
+        <p class="muted" style="margin-top:16px;max-width:34ch">Custom websites for local businesses, built and looked after by one developer in Boynton Beach, FL.</p>
+      </div>
+      <div><h4>Site</h4><ul><li><a href="start.html">Start a project</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+15614803454" data-tel>(561) 480-3454</a></li><li><a href="mailto:axiomdigitalsol@gmail.com">axiomdigitalsol@gmail.com</a></li><li class="muted">Boynton Beach, FL</li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; <span data-year>2026</span> Axiom Digital Solutions. All rights reserved.</span><span><a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a></span></div>
+  </div>
+</footer>
+<script src="assets/axiom.js" defer></script>
+<script>
+/* Highlight the current section in the table of contents. */
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.toc a[href^="#"]'));
+  if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))}).filter(Boolean);
+  function set(id){links.forEach(function(a){var on=a===map[id];a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}
+  var io=new IntersectionObserver(function(es){
+    var vis=es.filter(function(e){return e.isIntersecting}); if(!vis.length) return;
+    vis.sort(function(a,b){return a.boundingClientRect.top-b.boundingClientRect.top}); set(vis[0].target.id);
+  },{rootMargin:'-80px 0px -65% 0px'});
+  heads.forEach(function(h){io.observe(h)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start your project | Axiom Digital Solutions</title>
+<link rel="canonical" href="https://axiomdigitalsol.com/start.html">
+<meta name="description" content="Tell Axiom Digital Solutions about your business and the website you want. Sending a request is free, and you get a free concept of your site before you pay anything.">
+<meta name="theme-color" content="#040914">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23040914'/%3E%3Cpath d='M32 12 50 52H41L32 31 23 52H14Z' fill='none' stroke='%2300D4FF' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M24 42h16' stroke='%233D8BFF' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/axiom.css">
+<style>
+/* ---------- start.html: project intake wizard ---------- */
+[hidden]{display:none!important}
+.intake{padding:clamp(36px,6vw,72px) 0 clamp(48px,7vw,88px)}
+@media (max-width:400px){.intake .wrap{width:min(100% - 28px,var(--wrap))}}
+.intake-head{max-width:780px;margin-bottom:clamp(26px,4vw,44px)}
+.intake-head h1{font-size:clamp(2.2rem,5.4vw,3.9rem)}
+.intake-head .lead{font-size:1.08rem;color:var(--muted);max-width:60ch;margin:0}
+.intake-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media (min-width:1000px){
+  .intake-grid{grid-template-columns:minmax(0,1fr) 320px;gap:44px;align-items:start}
+  .next{order:2;position:sticky;top:calc(var(--header-h) + 24px)}
+}
+
+/* What happens next */
+.next{padding:24px 22px}
+.next .kicker{margin-bottom:.7rem}
+.next h2{font-size:1.35rem;margin-bottom:18px}
+.next-list{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.next-list li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;position:relative;padding-bottom:18px}
+.next-list li:last-child{padding-bottom:0}
+.next-list li::before{content:"";position:absolute;left:17px;top:38px;bottom:4px;width:1px;background:linear-gradient(var(--line-hi),var(--line))}
+.next-list li:last-child::before{display:none}
+.next-list .n{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--line-hi);border-radius:9px;font:500 .78rem/1 var(--font-mono);color:var(--neon);background:rgba(0,212,255,.06)}
+.next-list p{margin:5px 0 0;color:var(--muted);font-size:.94rem;line-height:1.5}
+.next-list strong{font:600 1rem/1.3 var(--font-head);color:var(--text)}
+.next-contact{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.next-contact p{font:500 .72rem/1 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.next-contact a{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--text);font-size:.95rem;overflow-wrap:anywhere}
+.next-contact a:hover{color:var(--neon)}
+.next-contact svg{width:18px;height:18px;flex:none;color:var(--neon)}
+.save-note{margin:16px 0 0;font-size:.82rem;color:var(--dim)}
+@media (max-width:999px){
+  .next{padding:20px 18px}
+  .next h2{font-size:1.2rem;margin-bottom:14px}
+  .next .kicker{display:none}
+  .next-list li{padding-bottom:12px}
+  .next-contact{margin-top:14px;padding-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}
+  .next-contact p{width:100%;margin-bottom:2px}
+  .save-note{display:none}
+}
+@media (min-width:600px) and (max-width:999px){
+  .next-list{grid-template-columns:1fr 1fr;column-gap:24px}
+  .next-list li{padding-bottom:16px}
+  .next-list li::before{display:none}
+}
+
+/* Form shell + HUD corners */
+.form-shell{position:relative;min-width:0}
+.corners{position:absolute;inset:-7px;pointer-events:none;z-index:2;--c:var(--neon);--s:22px;--w:2px;opacity:.85;
+  background:
+   linear-gradient(var(--c),var(--c)) 0 0/var(--s) var(--w),linear-gradient(var(--c),var(--c)) 0 0/var(--w) var(--s),
+   linear-gradient(var(--c),var(--c)) 100% 0/var(--s) var(--w),linear-gradient(var(--c),var(--c)) 100% 0/var(--w) var(--s),
+   linear-gradient(var(--c),var(--c)) 0 100%/var(--s) var(--w),linear-gradient(var(--c),var(--c)) 0 100%/var(--w) var(--s),
+   linear-gradient(var(--c),var(--c)) 100% 100%/var(--s) var(--w),linear-gradient(var(--c),var(--c)) 100% 100%/var(--w) var(--s);
+  background-repeat:no-repeat;filter:drop-shadow(0 0 5px rgba(0,212,255,.55))}
+.form-panel{padding:clamp(20px,4vw,40px);overflow:hidden;color-scheme:dark;scroll-margin-top:calc(var(--header-h) + 20px)}
+.form-panel::after{content:"";position:absolute;left:0;right:0;top:0;height:90px;pointer-events:none;opacity:0;
+  background:linear-gradient(180deg,transparent,rgba(0,212,255,.08) 60%,rgba(0,212,255,.25) 62%,transparent 64%)}
+.form-panel.scan::after{animation:scan 1s ease-out}
+@keyframes scan{0%{opacity:1;transform:translateY(-90px)}100%{opacity:0;transform:translateY(520px)}}
+
+/* HUD progress */
+.hud{margin-bottom:30px}
+.hud-top{display:flex;align-items:baseline;gap:14px;font:500 .74rem/1.2 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.hud-count{font-size:.95rem;letter-spacing:.08em;color:var(--dim);white-space:nowrap}
+.hud-count b{color:var(--neon);font-weight:500;text-shadow:0 0 12px rgba(0,212,255,.6)}
+.hud-name{color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.hud-pct{margin-left:auto;color:var(--dim)}
+.track{position:relative;height:2px;margin:16px 5px 0;background:var(--line);border-radius:2px}
+.track-fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:2px;background:linear-gradient(90deg,var(--neon-2),var(--neon));box-shadow:0 0 10px var(--neon);transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.track-fill::after{content:"";position:absolute;right:-1px;top:50%;width:min(40px,100%);height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent,var(--neon-3));animation:shimmer 2.4s ease-in-out infinite}
+@keyframes shimmer{0%,100%{opacity:.2}50%{opacity:1}}
+.track-dots{list-style:none;margin:0;padding:0;position:absolute;inset:0}
+.track-dots li{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;transform:rotate(45deg);border-radius:2px;background:var(--bg-2);border:1px solid var(--line-hi);transition:background .3s,box-shadow .3s,border-color .3s}
+.track-dots li.done{background:var(--neon);border-color:var(--neon)}
+.track-dots li.now{background:var(--bg);border-color:var(--neon);box-shadow:0 0 0 4px rgba(0,212,255,.14),0 0 14px var(--neon)}
+.track-dots li span{position:absolute;top:14px;left:50%;transform:rotate(-45deg) translate(-50%,0);transform-origin:0 0;display:none}
+.track-labels{position:relative;height:16px;margin:14px 5px 0;display:none}
+.track-labels span{position:absolute;top:0;transform:translateX(-50%);font:500 .66rem/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);white-space:nowrap;transition:color .3s}
+.track-labels span:first-child{transform:none}
+.track-labels span:last-child{transform:translateX(-100%)}
+.track-labels span.done{color:var(--muted)}
+.track-labels span.now{color:var(--neon)}
+@media (min-width:700px){.track-labels{display:block}}
+
+.restored{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:-8px 0 24px;padding:10px 14px;border:1px dashed var(--line-hi);border-radius:var(--radius-sm);font-size:.9rem;color:var(--muted);background:rgba(0,212,255,.04)}
+.restored button{background:none;border:0;color:var(--neon);font:500 .9rem var(--font-body);cursor:pointer;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+
+/* Steps */
+.step{border:0;margin:0;padding:0;min-width:0}
+.step + .step{margin-top:44px;padding-top:40px;border-top:1px dashed var(--line)}
+.wiz .step{display:none}
+.wiz .step + .step{margin-top:0;padding-top:0;border-top:0}
+.wiz .step-kicker{display:none}
+.wiz .step.is-active{display:block;animation:stepIn .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes stepIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.step-kicker{font:500 .74rem/1 var(--font-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--neon);margin:0 0 12px}
+.step h2{font-size:clamp(1.6rem,3.4vw,2.25rem);margin-bottom:.3em}
+.step h2:focus{outline:none}
+.step h2:focus-visible{outline:2px solid var(--neon);outline-offset:4px}
+.step-intro{color:var(--muted);margin-bottom:26px;max-width:62ch}
+.req-note{font:400 .8rem/1.4 var(--font-mono);color:var(--dim);margin:0 0 20px}
+.req{color:var(--neon);margin-left:3px}
+.opt-tag{font:400 .74rem/1 var(--font-mono);color:var(--dim);margin-left:6px;letter-spacing:.04em}
+.sub-h{font:500 .74rem/1 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:8px 0 14px;display:flex;align-items:center;gap:10px}
+.sub-h::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* Fields */
+.form-panel .field{margin-bottom:20px}
+.form-panel .field > label{transition:color .2s}
+.form-panel .field:focus-within > label{color:var(--neon-3)}
+.form-panel input:not([type=checkbox]):not([type=radio]),.form-panel textarea,.form-panel select{font-size:1rem}
+.form-panel input[type=time]{width:100%;min-height:48px;padding:10px 12px;border-radius:var(--radius-sm);border:1px solid var(--line);background:rgba(4,12,28,.75);color:var(--text);font:400 1rem/1.4 var(--font-body);transition:border-color .2s,box-shadow .2s}
+.form-panel input:not([type=checkbox]):not([type=radio]):focus,.form-panel textarea:focus{border-color:var(--neon);background:rgba(6,18,42,.92);box-shadow:0 0 0 3px rgba(0,212,255,.16),0 0 26px rgba(0,212,255,.22)}
+.form-panel textarea{min-height:104px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr);column-gap:18px}
+@media (min-width:640px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.error-msg{display:flex;gap:8px;align-items:flex-start;margin:0;line-height:1.4}
+.error-msg::before{content:"!";flex:none;width:16px;height:16px;margin-top:1px;border-radius:50%;background:var(--err);color:var(--bg);font:700 .7rem/16px var(--font-mono);text-align:center}
+.field.has-error > label{color:var(--err)!important}
+.field.has-error > label.opt{border-color:var(--err);color:var(--text)!important}
+.form-panel [aria-invalid="true"]{box-shadow:0 0 0 3px rgba(255,107,129,.15)}
+
+/* Option cards (real checkboxes/radios) */
+.group{border:0;padding:0;margin:0 0 24px;min-width:0}
+.group legend{padding:0;margin-bottom:6px;font-weight:500}
+.group .hint{display:block;font-size:.85rem;color:var(--dim);margin:0 0 12px}
+.group legend + .opts{margin-top:10px}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.opts.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.opt{position:relative;display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius-sm);
+  background:rgba(4,12,28,.6);cursor:pointer;font-weight:500;line-height:1.35;transition:border-color .2s,background .2s,box-shadow .2s}
+.opt:hover{border-color:var(--line-hi);background:rgba(10,26,56,.7)}
+.opt:has(input:checked){border-color:var(--neon);background:rgba(0,212,255,.08);box-shadow:inset 0 0 0 1px rgba(0,212,255,.3),0 0 22px rgba(0,212,255,.14)}
+.opt:has(input:focus-visible){outline:2px solid var(--neon);outline-offset:2px}
+.opt input{-webkit-appearance:none;appearance:none;flex:none;width:20px;height:20px;margin:0;border:1.5px solid var(--line-hi);border-radius:5px;background:rgba(4,12,28,.9);cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s}
+.opt input:focus{outline:none}
+.opt input[type=radio]{border-radius:50%}
+.opt input:checked{border-color:var(--neon);box-shadow:0 0 10px rgba(0,212,255,.55)}
+.opt input[type=checkbox]:checked{background:var(--neon) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.5' fill='none' stroke='%23001024' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.opt input[type=radio]:checked{background:radial-gradient(circle,var(--neon) 0 4.5px,transparent 5.5px)}
+.opt .ot{display:flex;flex-direction:column;min-width:0}
+.opt .os{font-size:.84rem;font-weight:400;color:var(--muted);margin-top:3px;line-height:1.45}
+.opt.top{align-items:flex-start}
+.opt.top input{margin-top:2px}
+.opt .tag{display:inline-block;margin-top:6px;align-self:flex-start;font:500 .68rem/1.3 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--warn);border:1px solid rgba(255,200,87,.35);border-radius:999px;padding:2px 8px}
+.price{font:500 .86rem/1.3 var(--font-mono);color:var(--neon);margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips .opt{min-height:44px;padding:8px 16px 8px 12px;border-radius:999px;gap:10px}
+.chips .opt input{width:16px;height:16px;border-radius:4px}
+.cond{margin-top:14px}
+
+/* Hours grid */
+.hours-rows{border-top:1px solid var(--line);margin-bottom:12px}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line);align-items:center}
+.hday{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer;font-weight:500}
+.sw{-webkit-appearance:none;appearance:none;flex:none;width:42px!important;height:24px!important;margin:0;border-radius:999px;border:1px solid var(--line-hi);cursor:pointer;
+  background:radial-gradient(circle at 11px 50%,var(--muted) 0 6.5px,transparent 7.5px),rgba(4,12,28,.9);transition:background .25s,box-shadow .25s}
+.sw:checked{border-color:var(--neon);background:radial-gradient(circle at calc(100% - 11px) 50%,var(--bg) 0 6.5px,transparent 7.5px),var(--neon);box-shadow:0 0 12px rgba(0,212,255,.45)}
+.sw:focus{outline:none}
+.sw:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+.hval{min-width:0}
+.hclosed{font:500 .78rem/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.htimes{display:none;align-items:center;gap:10px}
+.htimes input{flex:1;min-width:0}
+.htimes .to{font:400 .8rem var(--font-mono);color:var(--dim)}
+.hrow.on .hclosed{display:none}
+.hrow.on .htimes{display:flex}
+@media (max-width:559px){.hrow:not(.on){grid-template-columns:auto 1fr}.hrow:not(.on) .hval{text-align:right}}
+@media (min-width:560px){.hrow{grid-template-columns:150px minmax(0,1fr)}}
+@media (max-width:419px){
+  .htimes{gap:6px}
+  .form-panel .htimes input[type=time]{padding:10px 8px}
+  .htimes input::-webkit-calendar-picker-indicator{display:none}
+}
+
+/* Repeatable services rows */
+.svc-rows{display:grid;gap:12px;margin-bottom:12px}
+.svc-row{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) 44px;grid-template-areas:"s s" "p x"}
+.svc-row .s{grid-area:s}.svc-row .p{grid-area:p}.svc-row .x{grid-area:x}
+@media (min-width:560px){.svc-row{grid-template-columns:minmax(0,1fr) 9.5rem 44px;grid-template-areas:"s p x"}}
+.icon-btn{width:44px;height:48px;display:grid;place-items:center;border-radius:var(--radius-sm);border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;transition:color .2s,border-color .2s}
+.icon-btn:hover{color:var(--err);border-color:var(--err)}
+.icon-btn svg{width:16px;height:16px}
+.link-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px dashed var(--line-hi);border-radius:var(--radius-sm);background:transparent;color:var(--neon);font:500 .9rem var(--font-mono);cursor:pointer;transition:background .2s,border-color .2s}
+.link-btn:hover{background:rgba(0,212,255,.06);border-color:var(--neon)}
+
+/* Review */
+.summary{display:grid;gap:14px;margin-bottom:28px}
+.sum-block{border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(4,12,28,.5);padding:16px 18px}
+.sum-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.sum-head .n{font:500 .74rem/1 var(--font-mono);color:var(--neon);letter-spacing:.12em}
+.sum-head h3{margin:0;font-size:1.05rem;flex:1;min-width:0}
+.sum-edit{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line-hi);background:transparent;color:var(--neon);font:500 .82rem var(--font-mono);letter-spacing:.06em;cursor:pointer;transition:background .2s,box-shadow .2s}
+.sum-edit:hover{background:rgba(0,212,255,.08);box-shadow:var(--glow)}
+.sum-list{margin:0;display:grid;gap:8px}
+.sum-list div{display:grid;grid-template-columns:minmax(0,1fr);gap:0 16px}
+@media (min-width:600px){.sum-list div{grid-template-columns:190px minmax(0,1fr)}}
+.sum-list dt{font:500 .76rem/1.6 var(--font-mono);color:var(--dim);letter-spacing:.04em}
+.sum-list dd{margin:0;white-space:pre-line;overflow-wrap:anywhere;color:var(--text);font-size:.95rem}
+.sum-empty{margin:0;color:var(--dim);font-size:.9rem}
+.consent{display:grid;gap:12px;margin-bottom:18px}
+.consent .field{margin-bottom:0}
+.consent .opt{font-weight:400;font-size:.95rem;align-items:flex-start;padding:14px 16px}
+.consent .opt input{margin-top:2px}
+.free-note{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:var(--radius-sm);border:1px solid rgba(59,240,166,.25);background:rgba(59,240,166,.05);color:var(--text);font-size:.95rem;margin:0 0 8px}
+.free-note svg{width:20px;height:20px;flex:none;color:var(--ok);margin-top:2px}
+
+/* Actions */
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.form-actions .push{margin-left:auto}
+.form-actions .btn svg{width:16px;height:16px}
+#btn-send{min-width:220px}
+@media (max-width:520px){
+  .form-actions .btn{flex:1 1 auto}
+  #btn-send{flex-basis:100%;order:-1}
+  .form-actions .push{margin-left:0}
+}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid rgba(0,16,36,.3);border-top-color:#001024;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media (prefers-reduced-motion:reduce){
+  .wiz .step.is-active{animation:none}
+  .form-panel::after,.track-fill::after{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="bg-circuit" aria-hidden="true"></canvas>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Axiom Digital Solutions, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#071226" stroke="rgba(0,212,255,.45)"/><path d="M32 12 50 52H41L32 31 23 52H14Z" fill="none" stroke="#00D4FF" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 42h16" stroke="#3D8BFF" stroke-width="3.5"/><circle cx="32" cy="12" r="3" fill="#7CF3FF"/></svg>
+      <span class="brand-name"><b>AXIOM</b><small>Digital Solutions</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#process">Process</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="start.html" aria-current="page">Start a project</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="intake" aria-labelledby="page-h">
+  <div class="wrap">
+    <header class="intake-head">
+      <p class="kicker">New project // intake</p>
+      <h1 id="page-h">Start your <span class="grad">project</span></h1>
+      <p class="lead">Tell me about your business and the site you have in mind. It takes a few minutes, and only the starred fields are required. Sending it is free and doesn't commit you to anything.</p>
+    </header>
+
+    <div class="intake-grid">
+      <aside class="next panel panel-glow" aria-labelledby="next-h">
+        <p class="kicker">Process</p>
+        <h2 id="next-h">What happens next</h2>
+        <ol class="next-list">
+          <li><span class="n" aria-hidden="true">01</span><p><strong>You send this.</strong> It goes straight to Joshua Magalhaes.</p></li>
+          <li><span class="n" aria-hidden="true">02</span><p><strong>Joshua Magalhaes reviews it</strong> and contacts you within one business day.</p></li>
+          <li><span class="n" aria-hidden="true">03</span><p><strong>You get a free concept</strong> of your site, before you pay anything.</p></li>
+          <li><span class="n" aria-hidden="true">04</span><p><strong>You approve</strong> and pay the 50% deposit securely through Stripe. Your site is built and launched.</p></li>
+        </ol>
+        <div class="next-contact">
+          <p>Prefer to talk?</p>
+          <a href="tel:+15614803454" data-tel><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Call (561) 480-3454</span></a>
+          <a href="mailto:axiomdigitalsol@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>axiomdigitalsol@gmail.com</span></a>
+        </div>
+        <p class="save-note" id="save-note" hidden>Your answers are saved in this browser as you go, so you can come back later.</p>
+      </aside>
+
+      <div class="form-shell">
+        <span class="corners" aria-hidden="true"></span>
+        <div class="panel panel-glow form-panel" id="form-panel">
+          <div class="hud" id="hud" aria-hidden="true" hidden>
+            <div class="hud-top">
+              <span class="hud-count"><b id="hud-num">01</b> / 07</span>
+              <span class="hud-name" id="hud-name">About you</span>
+              <span class="hud-pct" id="hud-pct">0%</span>
+            </div>
+            <div class="track"><div class="track-fill" id="track-fill"></div><ol class="track-dots" id="track-dots"></ol></div>
+            <div class="track-labels" id="track-labels"></div>
+          </div>
+          <p class="sr-only" id="step-status" aria-live="polite"></p>
+          <div class="restored" id="restored" hidden><span>Welcome back. Your saved answers were restored.</span><button type="button" id="btn-reset">Start over</button></div>
+
+          <form id="intake" action="https://formsubmit.co/axiomdigitalsol@gmail.com" method="POST" accept-charset="UTF-8">
+            <input type="hidden" name="_subject" id="f-subject" value="New project request">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" id="f-next" value="" disabled>
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+            <!-- 01 You -->
+            <section class="step" id="step-1" data-title="About you" data-short="You" aria-labelledby="s1-h">
+              <p class="step-kicker">Step 01 / 07</p>
+              <h2 id="s1-h" tabindex="-1">About you</h2>
+              <p class="step-intro">So Joshua Magalhaes knows who to get back to, and how.</p>
+              <p class="req-note">Fields marked <span class="req" aria-hidden="true">*</span> are required.</p>
+              <div class="field" data-sum="Full name">
+                <label for="f-name">Full name<span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="f-name" name="Full name" autocomplete="name" required data-msg="Please enter your name.">
+                <p class="error-msg" id="f-name-err" hidden></p>
+              </div>
+              <div class="grid2">
+                <div class="field" data-sum="Email">
+                  <label for="f-email">Email<span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off" required data-msg="Please enter your email address.">
+                  <p class="error-msg" id="f-email-err" hidden></p>
+                </div>
+                <div class="field" data-sum="Mobile phone">
+                  <label for="f-phone">Mobile phone<span class="req" aria-hidden="true">*</span></label>
+                  <input type="tel" id="f-phone" name="Mobile phone" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-hint" data-msg="Please enter your mobile number.">
+                  <span class="hint" id="f-phone-hint">Include the area code.</span>
+                  <p class="error-msg" id="f-phone-err" hidden></p>
+                </div>
+              </div>
+              <fieldset class="group" data-sum="Preferred contact">
+                <legend>Preferred contact method</legend>
+                <div class="opts">
+                  <label class="opt"><input type="radio" name="Preferred contact" value="Call" id="pc-call"><span class="ot">Call</span></label>
+                  <label class="opt"><input type="radio" name="Preferred contact" value="Text" id="pc-text"><span class="ot">Text</span></label>
+                  <label class="opt"><input type="radio" name="Preferred contact" value="Email" id="pc-email"><span class="ot">Email</span></label>
+                </div>
+              </fieldset>
+              <div class="field" data-sum="Best time to reach">
+                <label for="f-time">Best time to reach you <span class="opt-tag">optional</span></label>
+                <input type="text" id="f-time" name="Best time to reach" placeholder="e.g. Weekdays after 3pm">
+              </div>
+            </section>
+
+            <!-- 02 Business -->
+            <section class="step" id="step-2" data-title="Your business" data-short="Business" aria-labelledby="s2-h">
+              <p class="step-kicker">Step 02 / 07</p>
+              <h2 id="s2-h" tabindex="-1">Your business</h2>
+              <p class="step-intro">The basics, plus anywhere your business already shows up online.</p>
+              <div class="field" data-sum="Business name">
+                <label for="f-biz">Business name<span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="f-biz" name="Business name" autocomplete="organization" required data-msg="Please enter your business name.">
+                <p class="error-msg" id="f-biz-err" hidden></p>
+              </div>
+              <div class="field" data-sum="Type of business">
+                <label for="f-type">Type of business or industry<span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="f-type" name="Type of business" placeholder="e.g. Barber shop, Italian restaurant, lawn care" required data-msg="Please tell me what kind of business it is.">
+                <p class="error-msg" id="f-type-err" hidden></p>
+              </div>
+              <div class="field" data-sum="Address or service area">
+                <label for="f-area">Address or service area<span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="f-area" name="Address or service area" autocomplete="street-address" required aria-describedby="f-area-hint" data-msg="Please add your address or the area you serve.">
+                <span class="hint" id="f-area-hint">Your street address, or the towns you cover if you go to your customers.</span>
+                <p class="error-msg" id="f-area-err" hidden></p>
+              </div>
+              <div class="field" data-sum="Current website">
+                <label for="f-site">Current website <span class="opt-tag">if any</span></label>
+                <input type="text" id="f-site" name="Current website" inputmode="url" autocomplete="url" spellcheck="false" autocapitalize="off" placeholder="yourbusiness.com">
+              </div>
+              <p class="sub-h">Online profiles <span class="opt-tag">optional</span></p>
+              <div class="grid2">
+                <div class="field" data-sum="Google Business link">
+                  <label for="f-google">Google Business Profile</label>
+                  <input type="text" id="f-google" name="Google Business link" inputmode="url" spellcheck="false" autocapitalize="off" placeholder="Link or exact listing name">
+                </div>
+                <div class="field" data-sum="Facebook">
+                  <label for="f-fb">Facebook</label>
+                  <input type="text" id="f-fb" name="Facebook" inputmode="url" spellcheck="false" autocapitalize="off" placeholder="facebook.com/...">
+                </div>
+                <div class="field" data-sum="Instagram">
+                  <label for="f-ig">Instagram</label>
+                  <input type="text" id="f-ig" name="Instagram" inputmode="url" spellcheck="false" autocapitalize="off" placeholder="@yourhandle">
+                </div>
+                <div class="field" data-sum="Yelp">
+                  <label for="f-yelp">Yelp</label>
+                  <input type="text" id="f-yelp" name="Yelp" inputmode="url" spellcheck="false" autocapitalize="off" placeholder="yelp.com/biz/...">
+                </div>
+              </div>
+              <div class="field" data-sum="Booking link">
+                <label for="f-book">Booking or ordering link</label>
+                <input type="text" id="f-book" name="Booking link" inputmode="url" spellcheck="false" autocapitalize="off" aria-describedby="f-book-hint" placeholder="Link">
+                <span class="hint" id="f-book-hint">For example Square, Vagaro, Booksy, Fresha, OpenTable or DoorDash.</span>
+              </div>
+            </section>
+
+            <!-- 03 Details -->
+            <section class="step" id="step-3" data-title="The details" data-short="Details" aria-labelledby="s3-h">
+              <p class="step-kicker">Step 03 / 07</p>
+              <h2 id="s3-h" tabindex="-1">The details</h2>
+              <p class="step-intro">Hours, services and what sets you apart. Skip anything you're not sure about.</p>
+
+              <fieldset class="group" id="hours-group" data-sum="Opening hours" data-kind="hours" hidden>
+                <legend>Opening hours</legend>
+                <span class="hint" id="hours-hint">Switch on the days you're open and set the times.</span>
+                <div class="hours-rows" id="hours-rows"></div>
+                <button type="button" class="link-btn" id="btn-copy-hours"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy times to all open days</button>
+              </fieldset>
+              <noscript>
+                <div class="field">
+                  <label for="f-hours-ns">Opening hours <span class="opt-tag">optional</span></label>
+                  <textarea id="f-hours-ns" name="Opening hours" placeholder="Mon-Fri 9am-6pm, Sat 10am-4pm, Sun closed"></textarea>
+                </div>
+              </noscript>
+              <input type="hidden" name="Opening hours" id="c-hours" disabled>
+              <div class="field" data-sum="Hours notes">
+                <label for="f-hours-notes">Notes about hours <span class="opt-tag">optional</span></label>
+                <input type="text" id="f-hours-notes" name="Hours notes" placeholder="e.g. By appointment only, holiday hours, seasonal">
+              </div>
+
+              <fieldset class="group" id="svc-group" data-sum="Services and prices" data-kind="services" hidden>
+                <legend>Main services or products</legend>
+                <span class="hint" id="svc-hint">Add a price only if you want it shown on the site.</span>
+                <div class="svc-rows" id="svc-rows"></div>
+                <button type="button" class="link-btn" id="btn-add-svc"><span aria-hidden="true">+</span> Add another</button>
+              </fieldset>
+              <noscript>
+                <div class="field">
+                  <label for="f-svc-ns">Main services or products <span class="opt-tag">optional</span></label>
+                  <span class="hint">One per line. Add prices only if you want them shown.</span>
+                  <textarea id="f-svc-ns" name="Services and prices"></textarea>
+                </div>
+              </noscript>
+              <input type="hidden" name="Services and prices" id="c-services" disabled>
+
+              <div class="field" data-sum="What makes you different">
+                <label for="f-diff">What makes you different? <span class="opt-tag">optional</span></label>
+                <textarea id="f-diff" name="What makes you different" placeholder="Why do customers pick you over the place down the street?"></textarea>
+              </div>
+              <div class="field" data-sum="Your customers">
+                <label for="f-cust">Who are your customers? <span class="opt-tag">optional</span></label>
+                <textarea id="f-cust" name="Your customers" placeholder="e.g. Families in Boynton Beach, retirees, local contractors"></textarea>
+              </div>
+            </section>
+
+            <!-- 04 Features -->
+            <section class="step" id="step-4" data-title="Features" data-short="Features" aria-labelledby="s4-h">
+              <p class="step-kicker">Step 04 / 07</p>
+              <h2 id="s4-h" tabindex="-1">Features</h2>
+              <p class="step-intro">What should your site do? Pick any that apply. Not sure? Leave it, and we'll talk it through.</p>
+              <fieldset class="group" data-sum="Features">
+                <legend class="sr-only">Features you'd like</legend>
+                <div class="opts wide">
+                  <label class="opt"><input type="checkbox" id="ft-call" name="Feature: Click-to-call" value="Click-to-call" data-group="Features"><span class="ot">Click-to-call</span></label>
+                  <label class="opt"><input type="checkbox" id="ft-map" name="Feature: Directions / map" value="Directions / map" data-group="Features"><span class="ot">Directions / map</span></label>
+                  <label class="opt"><input type="checkbox" id="ft-book" name="Feature: Online booking link" value="Online booking link" data-group="Features"><span class="ot">Online booking link</span></label>
+                  <label class="opt"><input type="checkbox" id="ft-menu" name="Feature: Menu / price list" value="Menu / price list" data-group="Features"><span class="ot">Menu / price list</span></label>
+                  <label class="opt"><input type="checkbox" id="ft-gallery" name="Feature: Photo gallery" value="Photo gallery" data-group="Features"><span class="ot">Photo gallery</span></label>
+                  <label class="opt"><input type="checkbox" id="ft-form" name="Feature: Contact form" value="Contact form" data-group="Features"><span class="ot">Contact form</span></label>
+                  <label class="opt top"><input type="checkbox" id="ft-reviews" name="Feature: Reviews section" value="Reviews section" data-group="Features"><span class="ot">Reviews section<span class="os">Your own real reviews</span></span></label>
+                  <label class="opt"><input type="checkbox" id="ft-lang" name="Feature: Spanish / second language" value="Spanish / second language" data-group="Features"><span class="ot">Spanish / second language</span></label>
+                  <label class="opt top"><input type="checkbox" id="ft-store" name="Feature: Online ordering / store" value="Online ordering / store" data-group="Features"><span class="ot">Online ordering / store<span class="tag">Quoted separately</span></span></label>
+                  <label class="opt"><input type="checkbox" id="ft-other" name="Feature: Other" value="Other" data-group="Features"><span class="ot">Other</span></label>
+                </div>
+              </fieldset>
+              <input type="hidden" name="Features" id="c-features" disabled>
+              <div class="field cond" data-show-if="ft-other" data-sum="Other features">
+                <label for="f-other">What else do you need?</label>
+                <input type="text" id="f-other" name="Other features" placeholder="Describe the feature">
+              </div>
+            </section>
+
+            <!-- 05 Style -->
+            <section class="step" id="step-5" data-title="Look &amp; feel" data-short="Style" aria-labelledby="s5-h">
+              <p class="step-kicker">Step 05 / 07</p>
+              <h2 id="s5-h" tabindex="-1">Look &amp; feel</h2>
+              <p class="step-intro">Point me in the right direction. All of this is optional.</p>
+              <fieldset class="group" data-sum="Mood">
+                <legend>Mood <span class="opt-tag">pick any</span></legend>
+                <div class="chips">
+                  <label class="opt"><input type="checkbox" id="md-modern" name="Mood: Modern" value="Modern" data-group="Mood"><span class="ot">Modern</span></label>
+                  <label class="opt"><input type="checkbox" id="md-elegant" name="Mood: Elegant" value="Elegant" data-group="Mood"><span class="ot">Elegant</span></label>
+                  <label class="opt"><input type="checkbox" id="md-bold" name="Mood: Bold" value="Bold" data-group="Mood"><span class="ot">Bold</span></label>
+                  <label class="opt"><input type="checkbox" id="md-friendly" name="Mood: Friendly" value="Friendly" data-group="Mood"><span class="ot">Friendly</span></label>
+                  <label class="opt"><input type="checkbox" id="md-minimal" name="Mood: Minimal" value="Minimal" data-group="Mood"><span class="ot">Minimal</span></label>
+                  <label class="opt"><input type="checkbox" id="md-luxury" name="Mood: Luxury" value="Luxury" data-group="Mood"><span class="ot">Luxury</span></label>
+                  <label class="opt"><input type="checkbox" id="md-playful" name="Mood: Playful" value="Playful" data-group="Mood"><span class="ot">Playful</span></label>
+                </div>
+              </fieldset>
+              <input type="hidden" name="Mood" id="c-mood" disabled>
+              <div class="field" data-sum="Color preferences">
+                <label for="f-colors">Color preferences</label>
+                <input type="text" id="f-colors" name="Color preferences" placeholder="e.g. Navy and gold, match my logo, no pink">
+              </div>
+              <div class="field" data-sum="Websites you like">
+                <label for="f-likes">Websites you like</label>
+                <textarea id="f-likes" name="Websites you like" aria-describedby="f-likes-hint" spellcheck="false" placeholder="One link per line"></textarea>
+                <span class="hint" id="f-likes-hint">Any site, any industry. A note on what you like about each helps.</span>
+              </div>
+              <fieldset class="group" data-sum="Logo">
+                <legend>Logo</legend>
+                <div class="opts">
+                  <label class="opt"><input type="radio" name="Logo" value="Have one" id="lg-have"><span class="ot">I have one</span></label>
+                  <label class="opt"><input type="radio" name="Logo" value="Need one" id="lg-need"><span class="ot">I need one</span></label>
+                  <label class="opt"><input type="radio" name="Logo" value="Not sure" id="lg-unsure"><span class="ot">Not sure</span></label>
+                </div>
+              </fieldset>
+              <div class="field" data-sum="Photos link">
+                <label for="f-photos">Link to your photos</label>
+                <input type="text" id="f-photos" name="Photos link" inputmode="url" spellcheck="false" autocapitalize="off" aria-describedby="f-photos-hint" placeholder="Google Drive, Dropbox or Instagram link">
+                <span class="hint" id="f-photos-hint">No uploads needed here. You can also email photos later to axiomdigitalsol@gmail.com.</span>
+              </div>
+              <div class="field" data-sum="Photos by email">
+                <label class="opt"><input type="checkbox" id="f-photos-later" name="Photos by email" value="Will email photos later"><span class="ot">I'll email my photos later</span></label>
+              </div>
+            </section>
+
+            <!-- 06 Domain & timeline -->
+            <section class="step" id="step-6" data-title="Domain &amp; timeline" data-short="Launch" aria-labelledby="s6-h">
+              <p class="step-kicker">Step 06 / 07</p>
+              <h2 id="s6-h" tabindex="-1">Domain &amp; timeline</h2>
+              <p class="step-intro">Your domain is registered in your name, at cost (about $10-15 a year). You own it.</p>
+              <fieldset class="group" data-sum="Owns a domain">
+                <legend>Do you already own a domain?</legend>
+                <div class="opts">
+                  <label class="opt"><input type="radio" name="Owns a domain" value="Yes" id="dm-yes"><span class="ot">Yes</span></label>
+                  <label class="opt"><input type="radio" name="Owns a domain" value="No" id="dm-no"><span class="ot">No</span></label>
+                  <label class="opt"><input type="radio" name="Owns a domain" value="Not sure" id="dm-unsure"><span class="ot">Not sure</span></label>
+                </div>
+                <div class="field cond" data-show-if="dm-yes" data-sum="Domain name">
+                  <label for="f-domain">Which domain?</label>
+                  <input type="text" id="f-domain" name="Domain name" inputmode="url" spellcheck="false" autocapitalize="off" placeholder="yourbusiness.com">
+                </div>
+              </fieldset>
+              <fieldset class="group" data-sum="Launch timeframe">
+                <legend>When would you like to launch?</legend>
+                <div class="opts">
+                  <label class="opt"><input type="radio" name="Launch timeframe" value="As soon as possible" id="tf-asap"><span class="ot">ASAP</span></label>
+                  <label class="opt"><input type="radio" name="Launch timeframe" value="2-4 weeks" id="tf-2"><span class="ot">2-4 weeks</span></label>
+                  <label class="opt"><input type="radio" name="Launch timeframe" value="1-2 months" id="tf-1"><span class="ot">1-2 months</span></label>
+                  <label class="opt"><input type="radio" name="Launch timeframe" value="Flexible" id="tf-flex"><span class="ot">Flexible</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="group" data-sum="Plan interest">
+                <legend>Which plan interests you?</legend>
+                <span class="hint" id="plan-hint">Just a starting point. Nothing is charged until you've seen your concept and approved a proposal.</span>
+                <div class="opts wide">
+                  <label class="opt top"><input type="radio" name="Plan interest" value="Launch: $800 build + $99/mo care" id="pl-launch"><span class="ot">Launch<span class="price">$800 build + $99/mo</span><span class="os">Custom site, 50% to start and 50% at launch. Care covers hosting, security, updates, up to 2 hrs of changes a month and Google Business Profile updates.</span></span></label>
+                  <label class="opt top"><input type="radio" name="Plan interest" value="Basic care: $49/mo" id="pl-basic"><span class="ot">Basic care<span class="price">$49/mo</span><span class="os">Hosting, your domain kept running and 1 small edit a month.</span></span></label>
+                  <label class="opt top"><input type="radio" name="Plan interest" value="Growth care: from $199/mo" id="pl-growth"><span class="ot">Growth care<span class="price">from $199/mo</span><span class="os">Adds social graphics, a review-request system and a monthly report.</span></span></label>
+                  <label class="opt top"><input type="radio" name="Plan interest" value="Not sure yet" id="pl-unsure"><span class="ot">Not sure yet<span class="os">That's fine. We can work it out together.</span></span></label>
+                </div>
+              </fieldset>
+              <div class="field" data-sum="Budget notes">
+                <label for="f-budget">Budget notes <span class="opt-tag">optional</span></label>
+                <textarea id="f-budget" name="Budget notes" placeholder="Anything about budget or timing I should know"></textarea>
+              </div>
+              <div class="field" data-sum="Anything else">
+                <label for="f-else">Anything else? <span class="opt-tag">optional</span></label>
+                <textarea id="f-else" name="Anything else"></textarea>
+              </div>
+            </section>
+
+            <!-- 07 Review & send -->
+            <section class="step" id="step-7" data-title="Review &amp; send" data-short="Review" aria-labelledby="s7-h">
+              <p class="step-kicker">Step 07 / 07</p>
+              <h2 id="s7-h" tabindex="-1">Review &amp; send</h2>
+              <p class="step-intro" id="s7-intro" hidden>Check that everything looks right. Use Edit to change a section.</p>
+              <noscript><p class="step-intro">Check your answers above, then send.</p></noscript>
+              <div class="summary" id="summary" hidden></div>
+              <div class="consent">
+                <div class="field">
+                  <label class="opt"><input type="checkbox" id="f-terms" name="Terms and Privacy" value="Agreed" required data-nosave data-msg="Please agree to the Terms of Service and Privacy Policy to send your request."><span class="ot"><span>I agree to the <a href="terms.html" target="_blank">Terms of Service</a> and <a href="privacy.html" target="_blank">Privacy Policy</a><span class="req" aria-hidden="true">*</span></span></span></label>
+                  <p class="error-msg" id="f-terms-err" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="opt"><input type="checkbox" id="f-sms" name="sms_consent" value="Yes" data-nosave><span class="ot"><span>Yes, Axiom Digital Solutions may text me about this project at the number above. Msg &amp; data rates may apply. Reply STOP to opt out. <span class="opt-tag">optional</span></span></span></label>
+                  <input type="hidden" name="sms_consent" value="No" id="f-sms-no" disabled>
+                </div>
+              </div>
+              <p class="free-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Sending this is free and doesn't commit you to anything. You'll get a free concept of your site before you pay anything.</span></p>
+            </section>
+
+            <div class="form-actions">
+              <button type="button" class="btn" id="btn-back" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Back</button>
+              <button type="button" class="btn" id="btn-to-review" hidden>Back to review</button>
+              <button type="button" class="btn btn-primary push" id="btn-next" hidden><span id="btn-next-label">Continue</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+              <button type="submit" class="btn btn-primary push" id="btn-send"><span id="btn-send-label">Send my request</span><svg id="btn-send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Axiom Digital Solutions, home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#071226" stroke="rgba(0,212,255,.45)"/><path d="M32 12 50 52H41L32 31 23 52H14Z" fill="none" stroke="#00D4FF" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 42h16" stroke="#3D8BFF" stroke-width="3.5"/><circle cx="32" cy="12" r="3" fill="#7CF3FF"/></svg><span class="brand-name"><b>AXIOM</b><small>Digital Solutions</small></span></a>
+        <p class="muted" style="margin-top:16px;max-width:34ch">Custom websites for local businesses, built and looked after by one developer in Boynton Beach, FL.</p>
+      </div>
+      <div><h4>Site</h4><ul><li><a href="start.html">Start a project</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+15614803454" data-tel>(561) 480-3454</a></li><li><a href="mailto:axiomdigitalsol@gmail.com">axiomdigitalsol@gmail.com</a></li><li class="muted">Boynton Beach, FL</li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; <span data-year>2026</span> Axiom Digital Solutions. All rights reserved.</span><span><a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a></span></div>
+  </div>
+</footer>
+<script src="assets/axiom.js" defer></script>
+<script>
+/* Project intake wizard. Without this script the form is one long page that submits normally. */
+(function(){
+  'use strict';
+  var form = document.getElementById('intake');
+  if (!form || !('querySelector' in document)) return;
+  var $ = function(id){ return document.getElementById(id); };
+  var KEY = 'axiom-intake-v1';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var steps = Array.prototype.slice.call(form.querySelectorAll('.step'));
+  var N = steps.length, cur = 1, maxSeen = 1, fromReview = false, sending = false, restoring = false;
+  var panel = $('form-panel'), status = $('step-status');
+  var DAYS = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+  var pad = function(n){ return (n < 10 ? '0' : '') + n; };
+
+  /* ---------- switch to wizard mode ---------- */
+  form.classList.add('wiz');
+  form.noValidate = true;
+  ['hud','hours-group','svc-group','s7-intro','summary','save-note','btn-back','btn-next'].forEach(function(id){ $(id).hidden = false; });
+  // Grouped checkboxes submit as one combined field (FormSubmit keeps only one value per name).
+  form.querySelectorAll('input[data-group]').forEach(function(i){ i.removeAttribute('name'); });
+
+  /* ---------- HUD ---------- */
+  var dots = $('track-dots'), labels = $('track-labels');
+  steps.forEach(function(s, i){
+    var li = document.createElement('li'); li.style.left = (i / (N - 1) * 100) + '%'; dots.appendChild(li);
+    var sp = document.createElement('span'); sp.textContent = s.getAttribute('data-short'); sp.style.left = (i / (N - 1) * 100) + '%'; labels.appendChild(sp);
+  });
+
+  /* ---------- conditional fields ---------- */
+  var conds = Array.prototype.slice.call(form.querySelectorAll('[data-show-if]'));
+  function updateConds(){ conds.forEach(function(c){ c.hidden = !$(c.getAttribute('data-show-if')).checked; }); }
+
+  /* ---------- opening hours grid ---------- */
+  var hoursRows = $('hours-rows');
+  DAYS.forEach(function(d, i){
+    var row = document.createElement('div'); row.className = 'hrow';
+    row.innerHTML = '<label class="hday"><input type="checkbox" class="sw" id="h-' + i + '-open" aria-describedby="hours-hint"><span>' + d + '</span></label>' +
+      '<div class="hval"><span class="hclosed">Closed</span><span class="htimes">' +
+      '<input type="time" id="h-' + i + '-from" step="900" aria-label="' + d + ' opening time">' +
+      '<span class="to" aria-hidden="true">to</span>' +
+      '<input type="time" id="h-' + i + '-to" step="900" aria-label="' + d + ' closing time"></span></div>';
+    hoursRows.appendChild(row);
+  });
+  function syncHours(){
+    DAYS.forEach(function(d, i){ $('h-' + i + '-open').closest('.hrow').classList.toggle('on', $('h-' + i + '-open').checked); });
+  }
+  hoursRows.addEventListener('change', function(e){
+    var t = e.target; if (!t.classList.contains('sw')) return;
+    var i = t.id.split('-')[1];
+    if (t.checked && !restoring){
+      if (!$('h-' + i + '-from').value) $('h-' + i + '-from').value = '09:00';
+      if (!$('h-' + i + '-to').value) $('h-' + i + '-to').value = '17:00';
+    }
+    syncHours();
+  });
+  $('btn-copy-hours').addEventListener('click', function(){
+    var src = -1; DAYS.forEach(function(d, i){ if (src < 0 && $('h-' + i + '-open').checked) src = i; });
+    if (src < 0){ announce('Switch on at least one day first.'); return; }
+    var f = $('h-' + src + '-from').value, t = $('h-' + src + '-to').value;
+    DAYS.forEach(function(d, i){ if ($('h-' + i + '-open').checked){ $('h-' + i + '-from').value = f; $('h-' + i + '-to').value = t; } });
+    announce('Copied ' + DAYS[src] + ' times to all open days.'); save();
+  });
+  function fmtTime(v){
+    if (!v) return '?'; var p = v.split(':'), h = +p[0], m = p[1];
+    return (h % 12 || 12) + ':' + m + (h < 12 ? ' AM' : ' PM');
+  }
+  function hoursList(){
+    var any = false, out = DAYS.map(function(d, i){
+      if (!$('h-' + i + '-open').checked) return d + ': Closed';
+      any = true; return d + ': ' + fmtTime($('h-' + i + '-from').value) + ' - ' + fmtTime($('h-' + i + '-to').value);
+    });
+    return any ? out : [];
+  }
+
+  /* ---------- services rows ---------- */
+  var svcRows = $('svc-rows'), svcCount = 0;
+  function renumberSvc(){
+    svcRows.querySelectorAll('.svc-row').forEach(function(r, i){
+      r.querySelector('.s').setAttribute('aria-label', 'Service or product ' + (i + 1));
+      r.querySelector('.p').setAttribute('aria-label', 'Price for item ' + (i + 1) + ', optional');
+      r.querySelector('.x').setAttribute('aria-label', 'Remove item ' + (i + 1));
+    });
+  }
+  function addSvc(s, p, focus){
+    var id = ++svcCount, row = document.createElement('div'); row.className = 'svc-row';
+    row.innerHTML = '<input type="text" class="s" id="svc-' + id + '-s" placeholder="Service or product" aria-describedby="svc-hint">' +
+      '<input type="text" class="p" id="svc-' + id + '-p" placeholder="Price (optional)">' +
+      '<button type="button" class="icon-btn x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
+    row.querySelector('.s').value = s || ''; row.querySelector('.p').value = p || '';
+    svcRows.appendChild(row); renumberSvc();
+    if (focus) row.querySelector('.s').focus();
+  }
+  svcRows.addEventListener('click', function(e){
+    var b = e.target.closest('.x'); if (!b) return;
+    var row = b.closest('.svc-row'), next = row.nextElementSibling || row.previousElementSibling;
+    row.remove();
+    if (!svcRows.children.length) addSvc();
+    renumberSvc();
+    (next && next.parentNode ? next.querySelector('.s') : svcRows.querySelector('.s')).focus();
+    announce('Item removed.'); save();
+  });
+  $('btn-add-svc').addEventListener('click', function(){ addSvc('', '', true); save(); });
+  function svcData(){ return Array.prototype.map.call(svcRows.querySelectorAll('.svc-row'), function(r){ return [r.querySelector('.s').value, r.querySelector('.p').value]; }); }
+  function servicesList(){
+    return svcData().filter(function(x){ return x[0].trim() || x[1].trim(); })
+      .map(function(x){ return (x[0].trim() || '(unnamed)') + (x[1].trim() ? ' - ' + x[1].trim() : ''); });
+  }
+
+  /* ---------- live region ---------- */
+  var annT;
+  function announce(msg){ status.textContent = ''; clearTimeout(annT); annT = setTimeout(function(){ status.textContent = msg; }, 60); }
+
+  /* ---------- validation ---------- */
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function setError(el, msg){
+    var err = $(el.id + '-err'), wrap = el.closest('.field');
+    var ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter(function(x){ return x && x !== el.id + '-err'; });
+    if (msg){
+      el.setAttribute('aria-invalid', 'true'); err.textContent = msg; err.hidden = false; ids.push(el.id + '-err');
+    } else {
+      el.removeAttribute('aria-invalid'); if (err){ err.textContent = ''; err.hidden = true; }
+    }
+    if (ids.length) el.setAttribute('aria-describedby', ids.join(' ')); else el.removeAttribute('aria-describedby');
+    if (wrap) wrap.classList.toggle('has-error', !!msg);
+  }
+  function checkField(el){
+    var msg = '', v = (el.value || '').trim();
+    if (el.type === 'checkbox'){ if (el.required && !el.checked) msg = el.getAttribute('data-msg'); }
+    else if (el.required && !v) msg = el.getAttribute('data-msg') || 'This field is required.';
+    else if (v && el.type === 'email' && !EMAIL_RE.test(v)) msg = 'Please enter a valid email address, like name@example.com.';
+    else if (v && el.type === 'tel' && v.replace(/\D/g, '').length < 10) msg = 'Please enter a phone number with the area code (10 digits).';
+    setError(el, msg); return !msg;
+  }
+  function validateStep(n){
+    var first = null;
+    steps[n - 1].querySelectorAll('[required], input[type=email], input[type=tel]').forEach(function(el){
+      if (!checkField(el) && !first) first = el;
+    });
+    return first;
+  }
+  form.addEventListener('input', function(e){ if (e.target.getAttribute('aria-invalid') === 'true') checkField(e.target); });
+  form.addEventListener('change', function(e){ if (e.target.getAttribute('aria-invalid') === 'true') checkField(e.target); });
+  form.addEventListener('focusout', function(e){
+    var t = e.target; if ((t.type === 'email' || t.type === 'tel') && t.value.trim()) checkField(t);
+  });
+
+  /* ---------- review summary ---------- */
+  function valueOf(box){
+    var kind = box.getAttribute('data-kind');
+    if (kind === 'hours') return hoursList().join('\n');
+    if (kind === 'services') return servicesList().join('\n');
+    var checks = box.querySelectorAll(':scope > .opts input, :scope > .chips input, :scope > label > input[type=checkbox]');
+    if (checks.length) return Array.prototype.filter.call(checks, function(c){ return c.checked; }).map(function(c){ return c.value; }).join(', ');
+    var el = box.querySelector('input:not([type=hidden]), textarea');
+    return el ? el.value.trim() : '';
+  }
+  function isOff(box){ var c = box.closest('[data-show-if]'); return c && c.hidden; }
+  function buildSummary(){
+    var wrap = $('summary'); wrap.textContent = '';
+    steps.slice(0, N - 1).forEach(function(s, i){
+      var block = document.createElement('div'); block.className = 'sum-block';
+      var head = document.createElement('div'); head.className = 'sum-head';
+      var n = document.createElement('span'); n.className = 'n'; n.textContent = pad(i + 1);
+      var h = document.createElement('h3'); h.textContent = s.getAttribute('data-title');
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'sum-edit'; b.textContent = 'Edit';
+      b.setAttribute('aria-label', 'Edit ' + s.getAttribute('data-title')); b.setAttribute('data-go', i + 1);
+      head.appendChild(n); head.appendChild(h); head.appendChild(b); block.appendChild(head);
+      var dl = document.createElement('dl'); dl.className = 'sum-list'; var count = 0;
+      s.querySelectorAll('[data-sum]').forEach(function(box){
+        if (isOff(box)) return;
+        var v = valueOf(box); if (!v) return;
+        var row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+        dt.textContent = box.getAttribute('data-sum'); dd.textContent = v;
+        row.appendChild(dt); row.appendChild(dd); dl.appendChild(row); count++;
+      });
+      if (count) block.appendChild(dl);
+      else { var p = document.createElement('p'); p.className = 'sum-empty'; p.textContent = 'Nothing added. That’s fine.'; block.appendChild(p); }
+      wrap.appendChild(block);
+    });
+  }
+  $('summary').addEventListener('click', function(e){
+    var b = e.target.closest('[data-go]'); if (!b) return;
+    fromReview = true; goTo(+b.getAttribute('data-go'));
+  });
+
+  /* ---------- navigation ---------- */
+  function goTo(n, opt){
+    opt = opt || {};
+    n = Math.max(1, Math.min(N, n));
+    steps.forEach(function(s, i){ s.classList.toggle('is-active', i === n - 1); });
+    cur = n; maxSeen = Math.max(maxSeen, n);
+    if (n === N){ buildSummary(); fromReview = false; }
+    var title = steps[n - 1].getAttribute('data-title');
+    $('hud-num').textContent = pad(n); $('hud-name').textContent = title;
+    $('hud-pct').textContent = Math.round((n - 1) / (N - 1) * 100) + '%';
+    $('track-fill').style.width = ((n - 1) / (N - 1) * 100) + '%';
+    Array.prototype.forEach.call(dots.children, function(li, i){ li.className = i < n - 1 ? 'done' : (i === n - 1 ? 'now' : ''); });
+    Array.prototype.forEach.call(labels.children, function(sp, i){ sp.className = i < n - 1 ? 'done' : (i === n - 1 ? 'now' : ''); });
+    $('btn-back').hidden = n === 1;
+    $('btn-next').hidden = n === N;
+    $('btn-send').hidden = n !== N;
+    $('btn-to-review').hidden = !(fromReview && n < N);
+    $('btn-next-label').textContent = n === N - 1 ? 'Review' : 'Continue';
+    if (opt.init) return;
+    announce('Step ' + n + ' of ' + N + ': ' + title);
+    if (!reduce){ panel.classList.remove('scan'); void panel.offsetWidth; panel.classList.add('scan'); }
+    var top = panel.getBoundingClientRect().top, hh = document.querySelector('.site-header').offsetHeight;
+    if (top < hh || top > window.innerHeight * 0.6) panel.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+    steps[n - 1].querySelector('h2').focus({ preventScroll: true });
+    save();
+  }
+  function advance(target){
+    var bad = validateStep(cur);
+    if (bad){ announce('Please fix the highlighted fields before continuing.'); bad.focus(); return; }
+    goTo(target);
+  }
+  $('btn-next').addEventListener('click', function(){ advance(cur + 1); });
+  $('btn-to-review').addEventListener('click', function(){ advance(N); });
+  $('btn-back').addEventListener('click', function(){ goTo(cur - 1); });
+  form.addEventListener('change', function(e){ if (e.target.closest('fieldset') || e.target.type === 'checkbox') updateConds(); });
+
+  /* ---------- save / restore (localStorage) ---------- */
+  function fields(){
+    return Array.prototype.filter.call(form.querySelectorAll('input, textarea, select'), function(el){
+      return el.id && el.type !== 'hidden' && !el.hasAttribute('data-nosave') && !el.closest('.svc-row');
+    });
+  }
+  var saveT;
+  function save(){
+    clearTimeout(saveT);
+    saveT = setTimeout(function(){
+      var data = { v: 1, step: cur, max: maxSeen, f: {}, svc: svcData() };
+      fields().forEach(function(el){ data.f[el.id] = (el.type === 'checkbox' || el.type === 'radio') ? el.checked : el.value; });
+      try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+    }, 200);
+  }
+  function restore(){
+    var data; try { data = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { data = null; }
+    if (!data || !data.f) return false;
+    var any = false; restoring = true;
+    Object.keys(data.f).forEach(function(id){
+      var el = $(id), v = data.f[id]; if (!el) return;
+      if (el.type === 'checkbox' || el.type === 'radio'){ el.checked = !!v; if (v) any = true; }
+      else if (typeof v === 'string'){ el.value = v; if (v.trim() && el.type !== 'time') any = true; }
+    });
+    (data.svc || []).forEach(function(x){ addSvc(x[0], x[1]); if ((x[0] || '').trim() || (x[1] || '').trim()) any = true; });
+    restoring = false;
+    if (!any) return false;
+    maxSeen = Math.min(N, data.max || 1);
+    return Math.min(maxSeen, data.step || 1);
+  }
+  form.addEventListener('input', save);
+  form.addEventListener('change', save);
+  $('btn-reset').addEventListener('click', function(){
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    form.reset(); svcRows.textContent = ''; addSvc(); addSvc();
+    form.querySelectorAll('[aria-invalid]').forEach(function(el){ setError(el, ''); });
+    syncHours(); updateConds(); maxSeen = 1; fromReview = false;
+    $('restored').hidden = true; goTo(1); announce('Form cleared. Step 1 of ' + N + ': ' + steps[0].getAttribute('data-title'));
+  });
+
+  /* ---------- submit (normal POST to FormSubmit, redirect to thanks.html) ---------- */
+  function setCombined(id, val){ var el = $(id); el.value = val; el.disabled = !val; }
+  var blanked = [];
+  form.addEventListener('submit', function(e){
+    if (cur < N){ e.preventDefault(); advance(cur + 1); return; }   // Enter key on earlier steps = Continue
+    if (sending){ e.preventDefault(); return; }
+    for (var i = 1; i <= N; i++){
+      var bad = validateStep(i);
+      if (bad){
+        e.preventDefault();
+        if (i !== cur){ fromReview = i < N; goTo(i); }
+        announce('Please fix the highlighted fields before sending.'); bad.focus(); return;
+      }
+    }
+    setCombined('c-hours', hoursList().join('; '));
+    setCombined('c-services', servicesList().join('; '));
+    setCombined('c-features', Array.prototype.filter.call(form.querySelectorAll('input[data-group="Features"]'), function(c){ return c.checked; }).map(function(c){ return c.value; }).join(', '));
+    setCombined('c-mood', Array.prototype.filter.call(form.querySelectorAll('input[data-group="Mood"]'), function(c){ return c.checked; }).map(function(c){ return c.value; }).join(', '));
+    $('f-sms-no').disabled = $('f-sms').checked;
+    var biz = $('f-biz').value.trim().replace(/\s+/g, ' ').slice(0, 90);
+    $('f-subject').value = biz ? 'New project request: ' + biz : 'New project request';
+    var nx = $('f-next'); nx.value = new URL('thanks.html', location.href).href; nx.disabled = false;
+    // Keep the email tidy: don't post empty optional fields or hidden conditional fields.
+    blanked = [];
+    form.querySelectorAll('input[name], textarea[name]').forEach(function(el){
+      if (el.type === 'hidden' || el.type === 'checkbox' || el.type === 'radio' || el.name === '_honey') return;
+      var c = el.closest('[data-show-if]');
+      if (!el.value.trim() || (c && c.hidden)){ el.disabled = true; blanked.push(el); }
+    });
+    sending = true;
+    var btn = $('btn-send'); btn.disabled = true; btn.setAttribute('aria-busy', 'true');
+    $('btn-send-label').textContent = 'Sending...';
+    $('btn-send-icon').outerHTML = '<span class="spin" id="btn-send-icon" aria-hidden="true"></span>';
+    $('btn-back').disabled = true;
+    announce('Sending your request.');
+  });
+  // Coming back with the Back button (bfcache): make the form usable again.
+  window.addEventListener('pageshow', function(e){
+    if (!e.persisted || !sending) return;
+    sending = false; blanked.forEach(function(el){ el.disabled = false; }); blanked = [];
+    var btn = $('btn-send'); btn.disabled = false; btn.removeAttribute('aria-busy');
+    $('btn-send-label').textContent = 'Send my request'; $('btn-back').disabled = false;
+  });
+
+  /* ---------- init ---------- */
+  var start = restore();
+  if (!svcRows.children.length){ addSvc(); addSvc(); }
+  else if (svcRows.children.length === 1) addSvc();
+  syncHours(); updateConds();
+  if (start){ $('restored').hidden = false; }
+  goTo(start || 1, { init: true });
+})();
+</script>
+</body>
+</html>
