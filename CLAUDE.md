@@ -1,5 +1,5 @@
 # Axiom Digital Solutions website
-Live: https://joshmagalhaes.github.io/ (GitHub Pages from `main`, root). One self-contained `index.html`.
+Live: https://axiomdigitalsol.com/ (custom domain via `CNAME`, DNS at Cloudflare; GitHub Pages from `main`, root). One self-contained `index.html`.
 
 Source of truth is the template in `joshmagalhaes/agency-ops`: `agency-site/index.html` + `setup/agency.json`, built with `python3 scripts/fill_placeholders.py` into `agency-site/dist/index.html`, then copied here. Edit the template, rebuild, copy, push to `main` (pushing deploys).
 
