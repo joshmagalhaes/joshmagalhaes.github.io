@@ -225,6 +225,10 @@
 .form-actions .push{margin-left:auto}
 .form-actions .btn svg{width:16px;height:16px}
 #btn-send{min-width:220px}
+.send-error{margin-top:18px;padding:16px 18px;border-radius:var(--radius-sm);border:1px solid var(--err);background:rgba(255,107,129,.08);color:var(--text)}
+.send-error strong{color:var(--err);display:block;margin-bottom:6px}
+.send-error p{margin:0;color:var(--muted)}
+.send-error:focus{outline:2px solid var(--err);outline-offset:3px}
 @media (max-width:520px){
   .form-actions .btn{flex:1 1 auto}
   #btn-send{flex-basis:100%;order:-1}
@@ -301,12 +305,9 @@
           <p class="sr-only" id="step-status" aria-live="polite"></p>
           <div class="restored" id="restored" hidden><span>Welcome back. Your saved answers were restored.</span><button type="button" id="btn-reset">Start over</button></div>
 
-          <form id="intake" action="https://formsubmit.co/axiomdigitalsol@gmail.com" method="POST" accept-charset="UTF-8">
+          <form id="intake" action="https://formspree.io/f/myejzewj" method="POST" accept-charset="UTF-8">
             <input type="hidden" name="_subject" id="f-subject" value="New project request">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_next" id="f-next" value="" disabled>
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <!-- 01 You -->
             <section class="step" id="step-1" data-title="About you" data-short="You" aria-labelledby="s1-h">
@@ -582,6 +583,10 @@
                 </div>
               </div>
               <p class="free-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Sending this is free and doesn't commit you to anything. You'll get a free concept of your site before you pay anything.</span></p>
+              <div class="send-error" id="send-error" role="alert" tabindex="-1" hidden>
+                <strong>Your request didn't go through.</strong>
+                <p>Nothing was lost: your answers are still here, so you can try <b>Send</b> again in a minute. Or reach Joshua Magalhaes directly: call or text <a href="tel:+15614803454" data-tel>(561) 480-3454</a>, or email <a href="mailto:axiomdigitalsol@gmail.com">axiomdigitalsol@gmail.com</a>.</p>
+              </div>
             </section>
 
             <div class="form-actions">
@@ -630,7 +635,7 @@
   form.classList.add('wiz');
   form.noValidate = true;
   ['hud','hours-group','svc-group','s7-intro','summary','save-note','btn-back','btn-next'].forEach(function(id){ $(id).hidden = false; });
-  // Grouped checkboxes submit as one combined field (FormSubmit keeps only one value per name).
+  // Grouped checkboxes submit as one combined field (keeps the email tidy: one line per group).
   form.querySelectorAll('input[data-group]').forEach(function(i){ i.removeAttribute('name'); });
 
   /* ---------- HUD ---------- */
@@ -873,7 +878,7 @@
     $('restored').hidden = true; goTo(1); announce('Form cleared. Step 1 of ' + N + ': ' + steps[0].getAttribute('data-title'));
   });
 
-  /* ---------- submit (normal POST to FormSubmit, redirect to thanks.html) ---------- */
+  /* ---------- submit (background POST to Formspree; thanks.html only after delivery is confirmed) ---------- */
   function setCombined(id, val){ var el = $(id); el.value = val; el.disabled = !val; }
   var blanked = [];
   form.addEventListener('submit', function(e){
@@ -894,11 +899,10 @@
     $('f-sms-no').disabled = $('f-sms').checked;
     var biz = $('f-biz').value.trim().replace(/\s+/g, ' ').slice(0, 90);
     $('f-subject').value = biz ? 'New project request: ' + biz : 'New project request';
-    var nx = $('f-next'); nx.value = new URL('thanks.html', location.href).href; nx.disabled = false;
     // Keep the email tidy: don't post empty optional fields or hidden conditional fields.
     blanked = [];
     form.querySelectorAll('input[name], textarea[name]').forEach(function(el){
-      if (el.type === 'hidden' || el.type === 'checkbox' || el.type === 'radio' || el.name === '_honey') return;
+      if (el.type === 'hidden' || el.type === 'checkbox' || el.type === 'radio' || el.name === '_gotcha') return;
       var c = el.closest('[data-show-if]');
       if (!el.value.trim() || (c && c.hidden)){ el.disabled = true; blanked.push(el); }
     });
@@ -907,14 +911,33 @@
     $('btn-send-label').textContent = 'Sending...';
     $('btn-send-icon').outerHTML = '<span class="spin" id="btn-send-icon" aria-hidden="true"></span>';
     $('btn-back').disabled = true;
+    $('send-error').hidden = true;
     announce('Sending your request.');
+    if (!window.fetch || !window.FormData) return;   // very old browsers: plain POST to Formspree's own thank-you page
+    e.preventDefault();
+    var fd = new FormData(form);
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 20000) : null;
+    fetch(form.action, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' }, signal: ctrl ? ctrl.signal : undefined })
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { ok: r.ok && j.ok !== false, j: j }; }); })
+      .then(function(res){ if (!res.ok) throw new Error('send failed'); location.href = 'thanks.html'; })
+      .catch(function(){ sendFailed(); })
+      .then(function(){ if (timer) clearTimeout(timer); });
   });
-  // Coming back with the Back button (bfcache): make the form usable again.
-  window.addEventListener('pageshow', function(e){
-    if (!e.persisted || !sending) return;
+  function resetSend(){
     sending = false; blanked.forEach(function(el){ el.disabled = false; }); blanked = [];
     var btn = $('btn-send'); btn.disabled = false; btn.removeAttribute('aria-busy');
     $('btn-send-label').textContent = 'Send my request'; $('btn-back').disabled = false;
+    var ic = $('btn-send-icon'); if (ic && ic.tagName !== 'svg') ic.outerHTML = '<svg id="btn-send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>';
+  }
+  function sendFailed(){
+    resetSend();
+    var box = $('send-error'); box.hidden = false; box.focus();
+  }
+  // Coming back with the Back button (bfcache): make the form usable again.
+  window.addEventListener('pageshow', function(e){
+    if (!e.persisted || !sending) return;
+    resetSend();
   });
 
   /* ---------- init ---------- */
