@@ -82,6 +82,7 @@
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="index.html#services">Services</a>
       <a href="index.html#process">Process</a>
+      <a href="index.html#work">Work</a>
       <a href="index.html#pricing">Pricing</a>
       <a href="index.html#faq">FAQ</a>
       <a class="btn btn-primary btn-sm nav-cta" href="start.html">Start a project</a>
@@ -127,13 +128,18 @@
         </svg>
         <p class="status-line"><b>Sent</b><span>Transmission complete</span></p>
         <h1 id="done-h">Request <span class="grad">received</span></h1>
-        <p class="lead">Thanks for sending your project details. They're on their way to Joshua Magalhaes, and nothing is owed. Here's what happens next.</p>
+        <p class="lead">Thanks for sending your details. They're on their way to Joshua Magalhaes, and nothing is owed. Here's what happens next.</p>
 
         <h2 class="sr-only">What happens next</h2>
-        <ol class="steps">
+        <ol class="steps" id="steps-web">
           <li><span class="n">01</span><strong>Review &amp; reply</strong><span class="d">Joshua Magalhaes reviews your request and contacts you within one business day.</span></li>
           <li><span class="n">02</span><strong>Free concept</strong><span class="d">You get a free concept of your site before you pay anything.</span></li>
           <li><span class="n">03</span><strong>Build &amp; launch</strong><span class="d">If you approve, you pay the 50% deposit securely through Stripe, and your site is built and launched.</span></li>
+        </ol>
+        <ol class="steps" id="steps-listing" hidden>
+          <li><span class="n">01</span><strong>Review &amp; reply</strong><span class="d">Joshua Magalhaes reviews your request and contacts you within one business day.</span></li>
+          <li><span class="n">02</span><strong>Listing fixes</strong><span class="d">Your listings are checked and corrected. Some sites confirm ownership with a code sent to your business phone or a postcard.</span></li>
+          <li><span class="n">03</span><strong>Pay when done</strong><span class="d">You get a before-and-after list of everything changed, and pay $149 only when the fixes are done.</span></li>
         </ol>
 
         <div class="actions">
@@ -164,6 +170,8 @@
 <script>
 /* The request reached Formspree and redirected here, so the saved draft on start.html is no longer needed. */
 try { localStorage.removeItem('axiom-intake-v1'); } catch (e) {}
+/* Sent as a listing fix only request (start.html redirects to thanks.html?for=listing): show those next steps. */
+if (/[?&]for=listing(?:&|$)/.test(location.search)) { document.getElementById('steps-web').hidden = true; document.getElementById('steps-listing').hidden = false; }
 </script>
 </body>
 </html>

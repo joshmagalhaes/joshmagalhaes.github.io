@@ -53,6 +53,13 @@
         "priceCurrency": "USD",
         "unitText": "MONTH"
       }
+    },
+    {
+      "@type": "Offer",
+      "name": "Listing fix",
+      "description": "One-time fix of your business listings on Google, Apple Maps, Bing, Facebook, Yelp and Yellow Pages so they all match: website link, hours, phone, address, business name and categories. Paid when the fixes are done. No website needed.",
+      "price": "149",
+      "priceCurrency": "USD"
     }
   ]
 }
@@ -403,6 +410,43 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
 .mini h3{font-size:1rem;margin-bottom:3px}
 .mini p{margin:0;color:var(--muted);font-size:.92rem}
 
+/* Listing fix: full-width card under the price grid */
+.lfix{margin-top:22px;padding:28px;display:grid;gap:22px 36px}
+@media (min-width:900px){.lfix{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr)}.lfix-foot{grid-column:1 / -1}}
+.lfix-name{font:700 1.5rem/1.1 var(--font-head);margin-bottom:12px}
+.lfix .amt{font-size:clamp(2.4rem,5vw,3.2rem)}
+.lfix .pm-note strong{color:var(--text)}
+.lfix-for{margin:0;color:var(--muted);font-size:.95rem}
+.lfix-notes{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);display:grid;gap:10px}
+.lfix-notes p{margin:0;color:var(--muted);font-size:.93rem}
+.lfix-notes strong{color:var(--text);font-weight:600}
+.lfix-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding-top:20px;border-top:1px solid var(--line)}
+.lfix-call{display:inline-flex;align-items:center;min-height:44px;font:500 .92rem/1.3 var(--font-mono);color:var(--muted)}
+.lfix-call:hover{color:var(--neon)}
+@media (max-width:520px){.lfix{padding:22px 20px}.lfix-foot .btn{flex:1 1 100%}}
+
+/* ---------- Example site (concept) ---------- */
+.work-grid{display:grid;gap:32px;align-items:start}
+@media (min-width:1040px){.work-grid{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:48px}}
+.work-show{margin:0;min-width:0}
+.work-stage{position:relative}
+.work-win img{display:block;width:100%;height:auto}
+.work-tag{flex:none;margin-left:auto;padding:4px 8px;border-radius:999px;border:1px solid rgba(255,200,87,.5);color:var(--warn);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,200,87,.08)}
+.work-phone{width:180px;margin:18px auto 0;border-radius:22px;padding:6px;background:#06101f;border:1px solid rgba(80,160,255,.35);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 30px rgba(0,212,255,.15)}
+.work-phone img{display:block;width:100%;height:auto;border-radius:16px}
+@media (min-width:700px){
+  .work-stage{padding:0 22px 46px 0}
+  .work-phone{position:absolute;right:0;bottom:0;width:23%;max-width:170px;margin:0}
+}
+.work-cap{margin-top:14px;font:500 .74rem/1.5 var(--font-mono);letter-spacing:.06em;color:var(--muted)}
+.work-info{padding:28px}
+.work-info h3{font-size:clamp(1.4rem,2.4vw,1.75rem);margin-bottom:4px}
+.work-meta{font:500 .8rem/1.4 var(--font-mono);letter-spacing:.08em;color:var(--muted);margin-bottom:20px}
+.work-note{margin-top:24px}
+.work-note strong{font-size:1.1rem}
+.work-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media (max-width:520px){.work-info{padding:22px 20px}.work-actions .btn{flex:1 1 100%}}
+
 /* ---------- Why ---------- */
 .why-grid{display:grid;gap:40px}
 @media (min-width:1040px){.why-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px}.why-intro{position:sticky;top:calc(var(--header-h) + 48px);align-self:start}}
@@ -502,6 +546,7 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
   .hero-glow{display:none}
   .js .blueprint .bp{stroke-dashoffset:0}
 }
+.work-win .addr .addr-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -519,6 +564,7 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="index.html#services">Services</a>
       <a href="index.html#process">Process</a>
+      <a href="index.html#work">Work</a>
       <a href="index.html#pricing">Pricing</a>
       <a href="index.html#faq">FAQ</a>
       <a class="btn btn-primary btn-sm nav-cta" href="start.html">Start a project</a>
@@ -790,11 +836,59 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
   </div>
 </section>
 
+<!-- ===== EXAMPLE SITE (concept, not a client) ===== -->
+<section class="sec" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker" data-scramble>03 / Example site</p>
+      <h2 class="h2" id="work-title">See the kind of site <span class="neon">I&nbsp;build.</span></h2>
+      <p>This is a concept I designed and built for a local pool hall, the same kind of free concept you'd get before paying anything.</p>
+    </div>
+
+    <div class="work-grid">
+      <figure class="work-show reveal">
+        <div class="work-stage">
+          <div class="win work-win">
+            <div class="win-bar url"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="addr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span class="addr-t">axiomdigitalsol.com/europa-billiards</span></span>
+              <span class="work-tag">Concept</span></div>
+            <img src="assets/work/europa-desktop.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Concept homepage for Europa Billiards on a laptop: the Europa Billiards name over a green pool table, with Get Directions and call buttons.">
+          </div>
+          <div class="work-phone">
+            <img src="assets/work/europa-phone.jpg" width="390" height="844" loading="lazy" decoding="async" alt="The same Europa Billiards concept homepage on a phone, with large Get Directions and call buttons.">
+          </div>
+        </div>
+        <figcaption class="work-cap">Screenshots of the live concept page, on a laptop and a phone.</figcaption>
+      </figure>
+
+      <div class="card work-info hud reveal">
+        <p class="eyebrow">Example site &middot; Concept</p>
+        <h3>Europa Billiards</h3>
+        <p class="work-meta">Pool hall &middot; Boynton Beach, FL</p>
+        <ul class="checks">
+          <li>A custom design, built around their business</li>
+          <li>Works on phones and laptops (both shown here)</li>
+          <li>Directions and tap-to-call buttons right at the top</li>
+        </ul>
+        <div class="callout work-note">
+          <strong>Concept, not their official website.</strong>
+          <p>I built it to show the owners of Europa Billiards what their site could look like. They haven't hired me or endorsed it.</p>
+        </div>
+        <div class="work-actions">
+          <a class="btn btn-primary" href="https://axiomdigitalsol.com/europa-billiards/" target="_blank" rel="noopener">View the concept site<span class="sr-only"> (opens in a new tab)</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+          <a class="btn btn-ghost" href="start.html">Get a free concept of yours</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== PRICING ===== -->
 <section class="sec" id="pricing" aria-labelledby="price-title">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="kicker" data-scramble>03 / Pricing</p>
+      <p class="kicker" data-scramble>04 / Pricing</p>
       <h2 class="h2" id="price-title">One price to build it. <span class="neon">One small monthly</span> to look after it.</h2>
       <p>No hidden fees, no long contract, no surprise invoices. Pay by card or bank through Stripe.</p>
     </div>
@@ -858,6 +952,33 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
         </div>
       </div>
     </div>
+
+    <article class="card lfix hud reveal" id="listing-fix" aria-labelledby="lfix-name">
+      <div class="lfix-price">
+        <p class="eyebrow">No website needed</p>
+        <h3 class="lfix-name" id="lfix-name">Listing fix</h3>
+        <p class="amt">$149 <span class="u">one time</span></p>
+        <p class="pm-note"><strong>Paid when the fixes are done.</strong> Nothing up front.</p>
+        <p class="lfix-for">For businesses whose online listings are out of date or don't match, whether or not you want a website.</p>
+      </div>
+      <div class="lfix-body">
+        <p class="eyebrow">What's included</p>
+        <ul class="checks">
+          <li>I check how your business shows up on Google, Apple Maps, Bing, Facebook, Yelp and Yellow Pages</li>
+          <li>I fix what's wrong so every listing matches: dead or wrong website links, hours, phone number, address, business name and categories</li>
+          <li>You get a short before-and-after list of everything I changed</li>
+        </ul>
+        <div class="lfix-notes">
+          <p><strong>What I need from you:</strong> access to your listings, or help verifying them. Some sites confirm ownership by sending a code to your business phone or mailing a postcard, and some directories take a few days to approve changes.</p>
+          <p><strong>Not included:</strong> reviews, ads, or any promise about search rankings.</p>
+          <p><strong>Website clients:</strong> Google Business Profile updates are already included in the $99/mo care plan.</p>
+        </div>
+      </div>
+      <div class="lfix-foot">
+        <a class="btn btn-primary" href="start.html?service=listing">Start a listing fix</a>
+        <a class="lfix-call" href="tel:+15614803454" data-tel><span class="break">or call/text <span style="white-space:nowrap">(561) 480-3454</span></span></a>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -865,7 +986,7 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
 <section class="sec" id="why" aria-labelledby="why-title">
   <div class="wrap why-grid">
     <div class="why-intro reveal">
-      <p class="kicker" data-scramble>04 / A fair question</p>
+      <p class="kicker" data-scramble>05 / A fair question</p>
       <h2 class="why-q" id="why-title"><span class="qm" aria-hidden="true">&gt;_</span> &ldquo;Why a website, when I already have Google, Facebook or Booksy?&rdquo;</h2>
       <p class="lead">Keep them. They're useful, and your website works alongside them. Here's what it adds.</p>
       <div class="compare" aria-hidden="true">
@@ -887,7 +1008,7 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
 <section class="sec" id="developer" aria-labelledby="dev-title">
   <div class="wrap dl-grid">
     <div class="dl-copy reveal">
-      <p class="kicker" data-scramble>05 / Direct line</p>
+      <p class="kicker" data-scramble>06 / Direct line</p>
       <h2 class="h2" id="dev-title">One developer. <span class="neon">No relay.</span></h2>
       <p>I'm <span class="name">Joshua Magalhaes</span>, based in Boynton Beach, FL. I design, build and look after every site myself, so there's no account manager and no call center between us.</p>
       <p>When you want something changed, you call, text or email me, and the person you talk to is the person who writes the code.</p>
@@ -913,7 +1034,7 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
 <section class="sec" id="faq" aria-labelledby="faq-title">
   <div class="wrap faq-grid">
     <div class="faq-intro reveal">
-      <p class="kicker" data-scramble>06 / Questions</p>
+      <p class="kicker" data-scramble>07 / Questions</p>
       <h2 class="h2" id="faq-title">Straight answers.</h2>
       <p class="lead">Something not covered here? Ask me directly.</p>
       <div class="contact-mini">
@@ -954,6 +1075,10 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
         <summary><span class="qn" aria-hidden="true">Q.08</span><span class="q">Will this get me to the top of Google?</span><span class="pm-ic" aria-hidden="true"></span></summary>
         <div class="ans"><p>Honestly, nobody can promise that, and you should be wary of anyone who does. What I do is set up the basics properly: correct business details, page titles and descriptions, a site that works well on phones, and a Google Business Profile that stays up to date. That gives you a solid footing.</p></div>
       </details>
+      <details class="qa">
+        <summary><span class="qn" aria-hidden="true">Q.09</span><span class="q">Can you just fix my Google listing without a website?</span><span class="pm-ic" aria-hidden="true"></span></summary>
+        <div class="ans"><p>Yes. The listing fix is $149, one time, and you pay when the fixes are done, nothing up front. I check how your business shows up on Google, Apple Maps, Bing, Facebook, Yelp and Yellow Pages, then fix what's wrong so every listing matches: website links, hours, phone number, address, business name and categories. You get a short before-and-after list of everything I changed. I'll need access to your listings or help verifying them; some sites send a code to your business phone or mail a postcard, and some directories take a few days to approve changes. It doesn't cover reviews, ads or any promise about search rankings.</p></div>
+      </details>
     </div>
   </div>
 </section>
@@ -975,7 +1100,7 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
         </svg>
       </div>
       <div class="cta-scan" aria-hidden="true"></div>
-      <p class="kicker" data-scramble style="justify-content:center">07 / Your move</p>
+      <p class="kicker" data-scramble style="justify-content:center">08 / Your move</p>
       <h2 id="cta-title">Let's build <span class="neon">yours.</span></h2>
       <p class="lead">Tell me about your business and I'll put together a free concept of your site. You see it before you pay anything.</p>
       <div class="cta-actions">
@@ -1102,7 +1227,7 @@ html{scroll-padding-top:calc(var(--header-h) + 14px)}
   var items=steps?steps.querySelectorAll('.step'):[];
   var prog=d.querySelector('.scroll-prog span');
   var hudSec=d.querySelector('[data-hud-sec]');
-  var secs=[['hero','00 / HERO'],['services','01 / BUILD'],['process','02 / PROCESS'],['pricing','03 / PRICING'],['why','04 / WHY'],['developer','05 / DIRECT'],['faq','06 / FAQ'],['start-now','07 / START']].map(function(s){return [d.getElementById(s[0]),s[1]]});
+  var secs=[['hero','00 / HERO'],['services','01 / BUILD'],['process','02 / PROCESS'],['work','03 / WORK'],['pricing','04 / PRICING'],['why','05 / WHY'],['developer','06 / DIRECT'],['faq','07 / FAQ'],['start-now','08 / START']].map(function(s){return [d.getElementById(s[0]),s[1]]});
   if(steps && !reduce) steps.classList.add('track-on');
   var ticking=false, lastSec='';
   function onScroll(){
